@@ -1,5 +1,4 @@
 ### Inception
-- [Ver seccion inception](inception)
 ----------
 ### Sprint 1
 ----------
