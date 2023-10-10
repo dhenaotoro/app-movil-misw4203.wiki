@@ -3,13 +3,13 @@
 | Historia de usuario | Descripción | Puntos de historia de usuario |
 | ------ | ------ | -------------------- |
 | HU01 | Consultar catálogo de álbumes | 2 |
-| HU02 | Consultar informacion detallada de un álbum | 2 |
+| HU02 | Consultar la información detallada de un álbum | 2 |
 | HU03 | Consultar el listado de artistas | 2 |
-| HU04 | Consultar la informacion detallada de un artista | 2 |
+| HU04 | Consultar la información detallada de un artista | 2 |
+| HU05 | Consultar listado de coleccionistas | 2 |
+| HU06 | Consultar la información detallada de coleccionista | 2 |
 | HU07 | Crear un álbum | 5 |
-| HU09 | Comentar un álbum | 3 |
-| HU10 | Agregar artistas favoritos | 3 |
-| HU15 | Agregar un álbum a un artista | 3 |
+| HU08 | Asociar tracks con un álbum | 3 |
 
 ## Evidencia reunión Lunes 9 de Octubre del 2023
 
