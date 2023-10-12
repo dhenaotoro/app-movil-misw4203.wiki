@@ -1,7 +1,7 @@
 ## Backlog
 
 | Historia de usuario | Descripción | Puntos de historia de usuario | Listado de tareas |
-| ------ | ------ | -------------------- |
+| ------ | ------ | -------------------- | -------------------- |
 | HU01 | Consultar catálogo de álbumes | 2 | |
 | HU02 | Consultar la información detallada de un álbum | 2 | |
 | HU03 | Consultar el listado de artistas | 2 | |
