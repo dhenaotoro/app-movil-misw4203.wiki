@@ -14,9 +14,9 @@
 _**Nota:** La lista de artistas por album no será incluida para estos 3 sprints debido a que está en la HU15 y no hace parte de las HU comprometidas para estos 3 sprints._
 
 ## Enlace al diseño UX/UI
-[Ver aquí diseño UX/UI de todas las HU]()
+[Ver [_**aquí**_](https://www.figma.com/proto/2BeMovtGRtvIZObjiLRHch/Desarrollo-m%C3%B3vil?type=design&node-id=1-395&t=pxJuRKbGOJ5BLBVk-0&scaling=min-zoom&page-id=0%3A1&starting-point-node-id=52%3A446) diseño UX/UI de todas las HU]()
 
-Diseño UX/UI de las historias de usuario **HU05 Consultar listado de coleccionistas** y **HU06 Consultar la información detallada de coleccionista** se encuentra [_**aquí**_](https://www.figma.com/proto/2BeMovtGRtvIZObjiLRHch/Desarrollo-m%C3%B3vil?type=design&node-id=1-395&t=pxJuRKbGOJ5BLBVk-0&scaling=min-zoom&page-id=0%3A1&starting-point-node-id=52%3A446)
+
 
 
 ## Evidencia reunión Lunes 9 de Octubre del 2023
