@@ -11,6 +11,9 @@
 | HU07 | Crear un álbum | 5 | |
 | HU08 | Asociar tracks con un álbum | 3 | |
 
+## Enlance al diseño UX/UI
+[Ver aqui diseño UX/UI]()
+
 ## Evidencia reunión Lunes 9 de Octubre del 2023
 
 ### Participantes: 
