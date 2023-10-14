@@ -1,4 +1,4 @@
-## Sobre el equipo
+## Reuniones del equipo
 
 | Equipo | Nombre | Horario de Reuniones |
 | ------ | ------ | -------------------- |
