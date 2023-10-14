@@ -15,6 +15,7 @@ _**Nota:** La lista de artistas por album no será incluida para estos 3 sprints
 
 ## Enlance al diseño UX/UI
 [Ver aqui diseño UX/UI de todas las HU]()
+HU05-HU06 (https://www.figma.com/proto/2BeMovtGRtvIZObjiLRHch/Desarrollo-m%C3%B3vil?type=design&node-id=1-898&t=yUywMI09VChKlk4u-0&scaling=min-zoom&page-id=0%3A1&starting-point-node-id=52%3A446)
 
 ## Evidencia reunión Lunes 9 de Octubre del 2023
 
