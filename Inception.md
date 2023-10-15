@@ -20,7 +20,7 @@ _**Nota:** El tablero kanban con las columnas esperadas (ToDo, Diseño, Implemen
 ## Enlace al diseño UX/UI
 En el [_**tablero**_](https://github.com/users/dhenaotoro/projects/3/views/2) se encuentran los enlaces de cada uno de los mockups. Igualmente se adjuntan aquí para cada HU. 
 
-**Nota:** Los diseños tienen navegabilidad para mostrar
+**Nota:** Los diseños tienen navegabilidad, para iniciar las HU dar click en el menú de hamburguesa en el lado superior derecho. 
 
 | Historia de usuario | Diseño UX/UI |
 | ------ | ------ |
