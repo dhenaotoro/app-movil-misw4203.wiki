@@ -18,7 +18,21 @@ _**Nota:** El backlog también se puede visualizar en el siguiente panel: [aquí
 _**Nota:** El tablero kanban con las columnas esperadas (ToDo, Diseño, Implementación, Integración, Pruebas y Done) se puede visualizar en el siguiente panel: [aquí](https://github.com/users/dhenaotoro/projects/3/views/2)_
 
 ## Enlace al diseño UX/UI
-Ver [_**aquí**_](https://www.figma.com/proto/2BeMovtGRtvIZObjiLRHch/Desarrollo-m%C3%B3vil?type=design&node-id=1-395&t=pxJuRKbGOJ5BLBVk-0&scaling=min-zoom&page-id=0%3A1&starting-point-node-id=52%3A446) diseño UX/UI de todas las HU
+En el [_**tablero**_](https://github.com/users/dhenaotoro/projects/3/views/2) se encuentran los enlaces de cada uno de los mockups. Igualmente se adjuntan aquí para cada HU. 
+
+**Nota:** Los diseños tienen navegabilidad para mostrar
+
+| Historia de usuario | Diseño UX/UI |
+| ------ | ------ |
+| HU01 | [_**Diseño HU01**_](https://www.figma.com/proto/2BeMovtGRtvIZObjiLRHch/Desarrollo-m%C3%B3vil?type=design&node-id=130-2032&t=ea9HaZ9TZZDO8AVk-0&scaling=min-zoom&page-id=0%3A1&starting-point-node-id=130%3A2032&show-proto-sidebar=1) |
+| HU02 |[_**Diseño HU02**_](https://www.figma.com/proto/2BeMovtGRtvIZObjiLRHch/Desarrollo-m%C3%B3vil?type=design&node-id=147-1752&t=zxDASjhl0GP3fZWh-0&scaling=min-zoom&page-id=0%3A1&starting-point-node-id=52%3A446)|
+| HU03 | [_**Diseño HU03**_](https://www.figma.com/proto/2BeMovtGRtvIZObjiLRHch/Desarrollo-m%C3%B3vil?page-id=0%3A1&type=design&node-id=137-2137&viewport=712%2C-1114%2C0.5&t=ymnziHOeeQdGfcpU-1&scaling=min-zoom&starting-point-node-id=52%3A446&show-proto-sidebar=1&mode=design)|
+| HU04 | [_**Diseño HU04**_](https://www.figma.com/proto/2BeMovtGRtvIZObjiLRHch/Desarrollo-m%C3%B3vil?page-id=0%3A1&type=design&node-id=137-2137&viewport=712%2C-1114%2C0.5&t=ymnziHOeeQdGfcpU-1&scaling=min-zoom&starting-point-node-id=52%3A446&show-proto-sidebar=1&mode=design)|
+| HU05 | [_**Diseño HU05**_](https://www.figma.com/proto/2BeMovtGRtvIZObjiLRHch/Desarrollo-m%C3%B3vil?type=design&node-id=129-1497&t=3QafIcvGU8QiU6G6-0&scaling=min-zoom&page-id=0%3A1&starting-point-node-id=52%3A446&show-proto-sidebar=1)|
+| HU06 |[_**Diseño HU06**_](https://www.figma.com/proto/2BeMovtGRtvIZObjiLRHch/Desarrollo-m%C3%B3vil?type=design&node-id=129-1497&t=3QafIcvGU8QiU6G6-0&scaling=min-zoom&page-id=0%3A1&starting-point-node-id=52%3A446&show-proto-sidebar=1)|
+| HU07 | [_**Diseño HU07**_](https://www.figma.com/proto/2BeMovtGRtvIZObjiLRHch/Desarrollo-m%C3%B3vil?type=design&node-id=130-1634&t=ea9HaZ9TZZDO8AVk-0&scaling=min-zoom&page-id=0%3A1&starting-point-node-id=52%3A446)|
+| HU08 | [_**Diseño HU08**_](https://www.figma.com/proto/2BeMovtGRtvIZObjiLRHch/Desarrollo-m%C3%B3vil?type=design&node-id=147-1752&t=zxDASjhl0GP3fZWh-0&scaling=min-zoom&page-id=0%3A1&starting-point-node-id=52%3A446)|
+
 
 ## Evidencia reunión Lunes 9 de Octubre del 2023
 
