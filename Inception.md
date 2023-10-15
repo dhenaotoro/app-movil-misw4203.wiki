@@ -1,6 +1,6 @@
 ## Backlog
 
-| Historia de usuario | Descripción | Resumen | Puntos de historia de usuario | Listado de tareas |
+| Historia de usuario | Descripción | Puntos de historia de usuario | Resumen | Listado de tareas |
 | ------ | ------ | -------------------- | -------------------- | -------------------- |
 | HU01 | Consultar catálogo de álbumes | 2 | Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan | <ul><li>Consumir servicio que consulta álbumes.</li><li>Construir pantalla para listar los albumes consultados.</li></ul> |
 | HU02 | Consultar la información detallada de un álbum | 2 | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él|<ul><li>Consumir servicio que consulta el detalle de un álbum seleccionado.</li><li>Construir pantalla para mostrar: <ol><li>Nombre</li><li>Imagen de caratula</li><li>Fecha de salida del mercado</li><li>Descripción</li><li>Genero</li><li>Casa discográfica</li><li>Listado de tracks.</li><ol></li></ul> |
