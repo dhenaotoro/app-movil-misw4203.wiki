@@ -13,11 +13,12 @@
 
 _**Nota:** La lista de artistas por album no será incluida para estos 3 sprints debido a que está en la HU15 y no hace parte de las HU comprometidas para estos 3 sprints._
 
+_**Nota:** El backlog también se puede visualizar en el siguiente panel: [aquí](https://github.com/users/dhenaotoro/projects/3/views/1)_
+
+_**Nota:** El tablero también se puede visualizar en el siguiente panel: [aquí](https://github.com/users/dhenaotoro/projects/3/views/2)_
+
 ## Enlace al diseño UX/UI
 Ver [_**aquí**_](https://www.figma.com/proto/2BeMovtGRtvIZObjiLRHch/Desarrollo-m%C3%B3vil?type=design&node-id=1-395&t=pxJuRKbGOJ5BLBVk-0&scaling=min-zoom&page-id=0%3A1&starting-point-node-id=52%3A446) diseño UX/UI de todas las HU
-
-
-
 
 ## Evidencia reunión Lunes 9 de Octubre del 2023
 
