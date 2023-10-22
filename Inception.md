@@ -21,14 +21,15 @@ _**Nota:** El tablero kanban con las columnas esperadas (ToDo, Diseño, Implemen
 
 Se adjunta el URL con navegabilidad que describen todas las HU, este URL se encuentra [_**aquí**_](https://www.figma.com/proto/2BeMovtGRtvIZObjiLRHch/Desarrollo-m%C3%B3vil?type=design&node-id=283-2897&t=MobMRrrBSjXHsj2k-0&scaling=min-zoom&page-id=0%3A1&starting-point-node-id=52%3A446&show-proto-sidebar=1)
 
-Se adjunta la imagen exportada desde Figma donde se describe la navegabilidada de todas las HU.
+Se adjunta la imagen exportada desde Figma donde se describe la navegabilidad de todas las HU.
 ![image](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/ce198591-a940-4a18-b639-b2640e61fca7)
 
 
 
 En el [_**tablero**_](https://github.com/users/dhenaotoro/projects/3/views/2) se encuentran los enlaces de cada uno de los mockups. Igualmente se adjuntan aquí para cada HU. 
 
-**Nota:** Los diseños tienen navegabilidad, para iniciar las HU dar click en el menú de hamburguesa en el lado superior derecho. 
+**Nota:** Los diseños tienen navegabilidad, para iniciar las HU dar click en el menú de hamburguesa en el lado superior derecho.
+Esta navegabilidad no esta para todos los componentes de cada imagen, fijarse en el icono del mouse cambia a un icono de mano indicando que partes son navegables. 
 
 | Historia de usuario | Diseño UX/UI |
 | ------ | ------ |
