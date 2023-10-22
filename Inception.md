@@ -75,3 +75,4 @@ De acuerdo a la retroalimentación recibida el día sábado 21 de Octubre a trav
 
 ![image (3)](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/bc77db00-a120-4ff5-8c81-5f4b71bd4b1c)
 
+<img width="1239" alt="Captura de pantalla 2023-10-22 a la(s) 12 52 45 p m" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/fb8f12a7-da71-4821-96a6-ee5f98a47505">
