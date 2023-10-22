@@ -68,7 +68,7 @@ Esta navegabilidad no esta para todos los componentes de cada imagen, fijarse en
 
 ### Resumen de bitácora:
 
-Debido a que la retroalimentación se recibió el día sábado 21 de Octubre a través de un PQR, se hicieron los siguientes ajustes:
+De acuerdo a la retroalimentación recibida el día sábado 21 de Octubre a través de un PQR, se hicieron los siguientes ajustes:
 
 * Se incluye el enlace a Figma con navegabilidad a todas las HU.
 * Se incluye imagen exportada de Figma donde se describe todas las interacciones de las diferentes pantallas de la aplicación.
