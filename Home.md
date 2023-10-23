@@ -24,6 +24,46 @@
 - Mantener un ambiente de comunicación oportuna y empática entre los miembros del equipo. 
 - Depositar en el OneDrive compartido por los integrantes del equipo, toda la documentación requerida para el proyecto Vinilos. Allí se debe incluir el documento de bitácora de la reunión de planeación de trabajo semanal (lunes 5:00 pm a 6:30 pm).
 
+## Evidencia reunión Lunes 9 de Octubre del 2023
+
+### Participantes: 
+
+- Diego Martin. 
+- Iván Sánchez. 
+- Sebastian Pineda. 
+- Daniel Henao. 
+
+### Resumen de bitácora:
+
+1. Definimos un contrato con los respectivos acuerdos de trabajo para el equipo de desarrollo de la aplicación Vinilos. 
+2. Elegimos las historias de usuario que se van a desarrollar en los próximos 3 Sprint. 
+3. Definimos los roles de cada integrante del equipo. 
+
+**_Evidencia de reunión realizada._**
+![image](https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/83d3cede-a8b9-4d41-b4b0-98af486ed2c4)
+
+## Evidencia reunión Domingo 22 de Octubre del 2023
+
+### Participantes: 
+
+- Diego Martin. 
+- Iván Sánchez. 
+- Sebastian Pineda. 
+- Daniel Henao. 
+
+### Resumen de bitácora:
+
+De acuerdo a la retroalimentación recibida el día sábado 21 de Octubre a través de un PQR, se hicieron los siguientes ajustes:
+
+* Se incluye el enlace a Figma con navegabilidad a todas las HU.
+* Se incluye imagen exportada de Figma donde se describe todas las interacciones de las diferentes pantallas de la aplicación.
+
+
+![image (3)](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/bc77db00-a120-4ff5-8c81-5f4b71bd4b1c)
+
+<img width="1239" alt="Captura de pantalla 2023-10-22 a la(s) 12 52 45 p m" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/fb8f12a7-da71-4821-96a6-ee5f98a47505">
+
+
 ## Flujo de trabajo:
 ![image](https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202314-Backend-Grupo01/assets/78186561/cee63f65-63f6-4f3b-a50d-774ea773dbec)
 
