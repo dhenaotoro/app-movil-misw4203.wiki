@@ -1,6 +1,9 @@
 # Semana 3
 
 ## Retrospectiva
+
+El link de la retrospectiva se puede encontrar [**__aquí__**](https://miro.com/app/board/uXjVNVsJGYc=/)
+
 ![Captura de pantalla 2023-10-26 a la(s) 5 48 07 p m](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/c28e67ea-9ae8-422c-9bb2-a8fd93ff46a0)
 ![Captura de pantalla 2023-10-26 a la(s) 5 48 38 p m](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/99603a9d-317e-450a-9b8a-ccd89d7fbe1c)
 
