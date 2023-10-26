@@ -108,19 +108,3 @@ Las ramas feature se llamarán **Feat/HU0X** y son para desarrollar historias de
 Las ramas hotfix se llamarán **Hotfix/HU0X** y son para corregir historias de usuario| Ivan Sanchez, Diego Martin, Sebastian Pineda, Daniel Henao | Cuando las historias de usuario estén desplegadas en los 3 ambientes y estemos a un día antes de la reunión de sprint review | En el repositorio remoto
 Cuando se finalice un sprint se realizara el merge a la rama main| Ivan Sanchez, Diego Martin, Sebastian Pineda, Daniel Henao | Cuando las historias de usuario estén desplegadas en los 3 ambientes y estemos a un día antes de la reunión de sprint review | En el repositorio remoto
 Después de hacer el merge de la rama main se creará una rama release a partir del cual se generará el apk de la aplicación a liberar **[NUEVO PASO EN EL FLUJO DE TRABAJO DE GITFLOW]** | Ivan Sanchez, Diego Martin, Sebastian Pineda, Daniel Henao | Cuando las historias de usuario estén desplegadas en los 3 ambientes y estemos a un día antes de la reunión de sprint review | En el repositorio remoto
-
-## Diseño arquitectónico del sistema
-
-### Diagrama de clases:
-![image](https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/488e9f07-e53e-4452-b969-bd2cf420aeb3)
-
-### Diagrama de paquetes:
-![image](https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/28d9bef5-5828-47e7-acbb-eb081e18d66a)
-
-### Diagrama de componentes:
-
-## Estrategia de pruebas:
-
-### Pruebas E2E manuales:
-
-### Pruebas unitarias usando Espresso:
