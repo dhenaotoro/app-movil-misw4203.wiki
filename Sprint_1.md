@@ -46,3 +46,22 @@ _**Nota:**_ En caso de no visualizarse el diagrama de clases, por favor ir al si
 ### Pruebas E2E manuales:
 
 ### Pruebas unitarias usando Espresso:
+
+## Evidencia reunión Lunes 23 de Octubre del 2023
+
+### Participantes: 
+
+- Diego Martin. 
+- Iván Sánchez. 
+- Sebastian Pineda. 
+- Daniel Henao. 
+
+### Resumen de bitácora:
+
+* Se revisan las tareas correspondientes a la tercera semana.
+* Cada miembro del equipo debe empezar a realizar los tutoriales de la semana para que sirvan de documentación y entrenamiento para el desarrollo de las HU que toca realizar en el sprint 1.
+* Se distribuyen las tareas correspondientes entre cada miembro del equipo para empezar a trabajar en esta semana.
+* Cada miembro del equipo debe empezar a desplegar el backend en su máquina local. 
+* En nuestra reunión de los jueves cada integrante hace un resumen de lo visto en la semana y se discuten las dudas si es el caso.
+
+![image (2)](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/cd52b8bd-049a-43b1-99ff-06281b883cc5)
