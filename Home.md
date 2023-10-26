@@ -111,6 +111,9 @@ Después de hacer el merge de la rama main se creará una rama release a partir 
 
 ## Diseño arquitectónico del sistema
 
+### Diagrama de clases
+![image](https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/76494648-dbb0-4494-9b9d-2a96bfb6bfe1)
+
 ## Estrategia de pruebas:
 
 ### Pruebas E2E manuales:
