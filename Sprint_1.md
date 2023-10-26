@@ -1,11 +1,6 @@
 ## Flujo de trabajo:
 ![image](https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202314-Backend-Grupo01/assets/78186561/cee63f65-63f6-4f3b-a50d-774ea773dbec)
 
-Propuesta de modificación:
-![image](https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/41591773-6185-4ea2-ab15-2ccb026b7e01)
-
-_Nota:_ La zona demarcarda con lineas descontínuas azules es donde el equipo realiza la revisión de los pull request tanto de las ramas de Hotfix/HUX como Feat/HUX
-
 Acción | Quíen | Cuándo | Dónde
 -- | -- | -- | --
 Revisar pull requests y dejar comentarios | Ivan Sanchez, Diego Martin, Sebastian Pineda, Daniel Henao | Cuando se envíen por alguno de los integrantes del equipo | En el grupo de slack compuesto por nosotros 4
