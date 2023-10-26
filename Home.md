@@ -90,6 +90,10 @@ De acuerdo a la retroalimentación recibida el día sábado 21 de Octubre a trav
 ## Flujo de trabajo:
 ![image](https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202314-Backend-Grupo01/assets/78186561/cee63f65-63f6-4f3b-a50d-774ea773dbec)
 
+Propuesta de modificación:
+![image](https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/41591773-6185-4ea2-ab15-2ccb026b7e01)
+
+
 Acción | Quíen | Cuándo | Dónde
 -- | -- | -- | --
 Revisar pull requests y dejar comentarios | Ivan Sanchez, Diego Martin, Sebastian Pineda, Daniel Henao | Cuando se envíen por alguno de los integrantes del equipo | En el grupo de slack compuesto por nosotros 4
@@ -102,3 +106,4 @@ Validar la versión de master en los 3 ambientes de Heroku| Ivan Sanchez, Diego 
 Las ramas feature se llamaran Feat/HU0X y son para desarrollar historias de usuario| Ivan Sanchez, Diego Martin, Sebastian Pineda, Daniel Henao | Cuando las historias de usuario estén desplegadas en los 3 ambientes y estemos a un día antes de la reunión de sprint review | En el repositorio remoto
 Las ramas hotfix se llamaran Hotfix/HU0X y son para corregir historias de usuario| Ivan Sanchez, Diego Martin, Sebastian Pineda, Daniel Henao | Cuando las historias de usuario estén desplegadas en los 3 ambientes y estemos a un día antes de la reunión de sprint review | En el repositorio remoto
 Cuando se finalice un sprint se realizara el merge a la rama main| Ivan Sanchez, Diego Martin, Sebastian Pineda, Daniel Henao | Cuando las historias de usuario estén desplegadas en los 3 ambientes y estemos a un día antes de la reunión de sprint review | En el repositorio remoto
+Después de hacer el merge de la rama main se creará una rama release a partir del cual se generará el apk de la aplicación a liberar [NUEVO PASO EN EL FLUJO DE TRABAJO DE GITFLOW] | Ivan Sanchez, Diego Martin, Sebastian Pineda, Daniel Henao | Cuando las historias de usuario estén desplegadas en los 3 ambientes y estemos a un día antes de la reunión de sprint review | En el repositorio remoto
