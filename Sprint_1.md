@@ -29,6 +29,7 @@ Después de hacer el merge de la rama main se creará una rama release a partir 
 ![image](https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/28d9bef5-5828-47e7-acbb-eb081e18d66a)
 
 ### Diagrama de componentes:
+![image](https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/d33e6a49-6ddd-46b5-9753-6e8b268b4b1e)
 
 ## Estrategia de pruebas:
 
