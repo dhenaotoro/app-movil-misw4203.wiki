@@ -1,7 +1,9 @@
 # Semana 3
 
 ## Retrospectiva
-![Captura de pantalla 2023-10-26 a la(s) 5 46 33 p m](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/4886dc95-53be-4250-93b3-b6c92332adb6)
+![Captura de pantalla 2023-10-26 a la(s) 5 48 07 p m](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/c28e67ea-9ae8-422c-9bb2-a8fd93ff46a0)
+![Captura de pantalla 2023-10-26 a la(s) 5 48 38 p m](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/99603a9d-317e-450a-9b8a-ccd89d7fbe1c)
+
 
 
 ## Flujo de trabajo:
