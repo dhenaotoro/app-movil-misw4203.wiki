@@ -33,6 +33,8 @@ Después de hacer el merge de la rama main se creará una rama release a partir 
 ### Diagrama de clases:
 ![image](https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/befe9cd6-3db3-4154-8c5f-55adfec51bdd)
 
+_**Nota:**_ En caso de no visualizarse el diagrama de clases, por favor ir al siguiente [link](https://uniandes-my.sharepoint.com/:i:/r/personal/id_sanchez2_uniandes_edu_co/Documents/Ingenier%C3%ADa%20de%20Software%20Aplicaciones%20M%C3%B3viles/Semana%203/Diagrama%20de%20clases.jpg?csf=1&web=1&e=cWJL2W) para visualizarlo haciendo zoom
+
 ### Diagrama de paquetes:
 ![image](https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/28d9bef5-5828-47e7-acbb-eb081e18d66a)
 
