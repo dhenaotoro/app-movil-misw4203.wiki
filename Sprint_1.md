@@ -37,7 +37,7 @@ _**Nota:**_ En caso de no visualizarse el diagrama de clases, por favor ir al si
 
 **1.3. Descripción:** Aplicación móvil que proporciona a coleccionistas aficionados la posibilidad de comprar o intercambiar discos en vinilo nuevos o usados.  
 
-**1.4. Funcionalidades Core: **
+**1.4. Funcionalidades Core**
 
 * Consultar catálogo de álbumes. 
 
@@ -61,7 +61,7 @@ _**Nota:**_ En caso de no visualizarse el diagrama de clases, por favor ir al si
 
 **2. Contexto de la estrategia de pruebas**
 
-**2.1. Objetivos:**
+**2.1. Objetivos**
 
 * Desarrollar pruebas automatizadas E2E con la herramienta Kraken en la aplicación móvil de vinilos con el propósito de encontrar posibles errores en la aplicación. 
 
@@ -74,6 +74,40 @@ _**Nota:**_ En caso de no visualizarse el diagrama de clases, por favor ir al si
 * Identificar y reportar posibles errores en la aplicación móvil de vinilos.
 
 **2.2. Duración de la iteración de pruebas:**  
+
+La iteración de pruebas del sprint 1 tiene una duración de dos semanas y los recursos con los cuales contamos son 4 ingenieros junior y en recursos computacionales 4 computadores de escritorio cuyas especificaciones se describen en la sección de recursos computacionales. En esta iteración cada uno de los ingenieros automatizadores dedicará 3 horas por 4 días a la semana ejecutando las pruebas E2E con la herramienta Kraken. 
+
+**2.3. Presupuesto de pruebas**
+
+**2.3.1 Recursos Humanos** 
+
+Para la ejecución de las pruebas, nuestro equipo está compuesto por cuatro ingenieros con conocimientos en pruebas de software. Los cuatro miembros han completado el curso de pruebas automatizadas de software, lo que nos ha permitido desarrollar habilidades y adquirir experiencia en el uso de diversas herramientas y tipos de pruebas. 
+
+Adicionalmente, dos de los integrantes del equipo cuentan con experiencia profesional en diferentes lenguajes de programación, incluyendo Kotlin, JavaScript, Java y Python, entre otros.  
+
+Para el sprint 1, cada miembro del equipo contribuirá con 8 horas de trabajo, lo que nos proporciona un total de 32 horas de esfuerzo dedicadas a la ejecución de las pruebas. 
+
+**2.3.2 Recursos Computacionales**
+
+Debido a la simplicidad de las primeras historias de usuario que vamos a probar, en las cuales desplegaremos únicamente información de una aplicación que consulta un backend y la muestra en la aplicación móvil, no consideramos necesario adquirir recursos de cómputo externos. Las pruebas se llevarán a cabo desde equipos locales de de los 4 ingenieros automatizadores del equipo, los cuales cuenta con las siguientes características: 
+
+* Sistema Operativo: macOS Ventura 13.6.1 
+* Memoria: 16GB
+* CPU: Apple M1 Pro
+
+* Sistema Operativo: Windows 10 Professional
+* Memoria: 16GB
+* CPU: Intel Core i5
+
+**2.3.3. Recursos Económicos para la contratación de servicios/personal** 
+
+No aplica.
+
+**2.4. TNT (Técnicas, Niveles y Tipos) de pruebas**  
+
+A continuación, se describen las técnicas, niveles y tipos de pruebas propuestos para el desarrollo de la estrategia de pruebas.
+
+ 
 
 ## Evidencia reunión Lunes 23 de Octubre del 2023
 
