@@ -25,9 +25,6 @@
 - Depositar en el OneDrive compartido por los integrantes del equipo, toda la documentación requerida para el proyecto Vinilos. Allí se debe incluir el documento de bitácora de la reunión de planeación de trabajo semanal (lunes 5:00 pm a 6:30 pm).
 
 
-
-<img width="1239" alt="Captura de pantalla 2023-10-22 a la(s) 12 52 45 p m" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/fb8f12a7-da71-4821-96a6-ee5f98a47505">
-
 ## Flujo de trabajo:
 ![image](https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202314-Backend-Grupo01/assets/78186561/cee63f65-63f6-4f3b-a50d-774ea773dbec)
 
