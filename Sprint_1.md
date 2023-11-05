@@ -150,9 +150,13 @@ public class AlbumTest {
 
     @Test
     public void testAlbumMenuItem() {
-        // Click on the hamburger icon to open the menu.
-        onView(withId(R.id.app_bar_main)).perform(click());
-        onView(allOf(withText("Album"), isDescendantOfA(withId(R.id.app_bar_main)))).perform(click());
+        // Abre el icono de navegación de la izquierda
+        onView(ViewMatchers.withId(R.id.drawer_layout)).perform(DrawerActions.open());
+
+        // Encontrar y hacer clikc en el elemento que corresponde a los albumes ID nav_home.
+        ViewInteraction navSlideshowItem = onView(ViewMatchers.withId(R.id.nav_home))
+                .check(ViewAssertions.matches(ViewMatchers.isDisplayed()))
+                .perform(ViewActions.click());
     }
 
 }
@@ -160,7 +164,23 @@ public class AlbumTest {
 
 * Test coleccionistas
 
+```
+public class CollectorTest {
+    @Rule
+    public ActivityScenarioRule<MainActivity> activityRule = new ActivityScenarioRule<>(MainActivity.class);
 
+    @Test
+    public void testCollectorMenuItem() {
+        // Abre el icono de navegación de la izquierda
+        onView(ViewMatchers.withId(R.id.drawer_layout)).perform(DrawerActions.open());
+
+        // Encontrar y hacer clikc en el elemento que corresponde a los coleccionistas ID nav_slideshow.
+        ViewInteraction navSlideshowItem = onView(ViewMatchers.withId(R.id.nav_slideshow))
+                .check(ViewAssertions.matches(ViewMatchers.isDisplayed()))
+                .perform(ViewActions.click());
+    }
+}
+```
 
 **4. Resultados de pruebas**
 
