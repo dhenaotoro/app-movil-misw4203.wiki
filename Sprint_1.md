@@ -139,6 +139,28 @@ La distribución de esfuerzo entre los miembros del equipo a lo largo de las pri
 
 **3. Ejecución de pruebas**
 
+A continuación se describen los códigos que se ejecutaron usando Espresso para validar el listado de álbumes y coleccionistas.
+
+* Test álbumes
+
+```
+public class AlbumTest {
+    @Rule
+    public ActivityScenarioRule<MainActivity> activityRule = new ActivityScenarioRule<>(MainActivity.class);
+
+    @Test
+    public void testAlbumMenuItem() {
+        // Click on the hamburger icon to open the menu.
+        onView(withId(R.id.app_bar_main)).perform(click());
+        onView(allOf(withText("Album"), isDescendantOfA(withId(R.id.app_bar_main)))).perform(click());
+    }
+
+}
+```
+
+* Test coleccionistas
+
+
 
 **4. Resultados de pruebas**
 
