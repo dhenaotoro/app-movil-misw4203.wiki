@@ -64,7 +64,7 @@ _**Nota:**_ En caso de no visualizarse el diagrama de clases, por favor ir al si
 
 **2.1. Objetivos**
 
-* Desarrollar pruebas automatizadas E2E con la herramienta Kraken en la aplicación móvil de vinilos con el propósito de encontrar posibles errores en la aplicación. 
+* Desarrollar pruebas automatizadas E2E con la herramienta Espresso en la aplicación móvil de vinilos con el propósito de encontrar posibles errores en la aplicación. 
 
 * Verificar el correcto funcionamiento de las historias de usuario establecidas para el sprint 1( Consultar catálogo de álbumes y Consultar listado de coleccionistas) 
  
@@ -72,7 +72,7 @@ _**Nota:**_ En caso de no visualizarse el diagrama de clases, por favor ir al si
 
 **2.2. Duración de la iteración de pruebas:**  
 
-La iteración de pruebas del sprint 1 tiene una duración de dos semanas y los recursos con los cuales contamos son 4 ingenieros junior y en recursos computacionales 4 computadores de escritorio cuyas especificaciones se describen en la sección de recursos computacionales. En esta iteración cada uno de los ingenieros automatizadores dedicará 3 horas por 4 días a la semana ejecutando las pruebas E2E con la herramienta Kraken. 
+La iteración de pruebas del sprint 1 tiene una duración de dos semanas y los recursos con los cuales contamos son 4 ingenieros junior y en recursos computacionales 4 computadores de escritorio cuyas especificaciones se describen en la sección de recursos computacionales. En esta iteración cada uno de los ingenieros automatizadores dedicará 3 horas por 4 días a la semana ejecutando las pruebas E2E con la herramienta Espresso. 
 
 **2.3. Presupuesto de pruebas**
 
@@ -107,7 +107,7 @@ A continuación, se describen las técnicas, niveles y tipos de pruebas propuest
 | Nivel | Tipo | Técnica | Objetivo |
 | ------ | ------ | -------------------- | -------------------- |
 | Integración | Pruebas funcionales de caja blanca | Manuales | Verificar el correcto funcionamiento de las historias de usuario establecidas para el sprint 1( Consultar catálogo de álbumes y Consultar listado de coleccionistas) 
-| Sistema | Pruebas funcionales de caja negra negativas| Automatizadas | Desarrollar pruebas automatizadas E2E con la herramienta Kraken en la aplicación móvil de vinilos con el propósito de encontrar posibles errores en la aplicación.  
+| Sistema | Pruebas funcionales de caja negra negativas| Automatizadas | Desarrollar pruebas automatizadas E2E con la herramienta Espresso en la aplicación móvil de vinilos con el propósito de encontrar posibles errores en la aplicación.  
 
 **2.5 Distribución de Esfuerzo**
 
