@@ -185,10 +185,11 @@ public class CollectorTest {
 **4. Resultados de pruebas**
 
 * Resultados álbumes
+![Captura de pantalla 2023-11-05 a la(s) 5 11 17 p m](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/0092db52-cb27-4230-9963-acdcf109b8c2)
 
-![Captura de pantalla 2023-11-05 a la(s) 3 40 20 p m](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/5b16d79d-43af-494a-b9e1-e697b69a307d)
 
 * Resultados coleccionistas
+![Captura de pantalla 2023-11-05 a la(s) 5 09 57 p m](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/850aa457-a69d-4ec6-9ee4-ba8811ad1106)
 
 
 ## Evidencia reunión Lunes 23 de Octubre del 2023
