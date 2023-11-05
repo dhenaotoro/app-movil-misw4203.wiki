@@ -83,23 +83,6 @@ De acuerdo a la retroalimentación recibida el día sábado 21 de Octubre a trav
 
 ![image (2)](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/cd52b8bd-049a-43b1-99ff-06281b883cc5)
 
-## Evidencia reunión Lunes 30 de Octubre del 2023
-
-### Participantes: 
-
-- Diego Martin. 
-- Iván Sánchez. 
-- Sebastian Pineda. 
-- Daniel Henao. 
-
-### Resumen de bitácora:
-
-* Vamos a empezar a realizar pair programming para realizar las dos primeras historias de usuario desde el día martes.
-* Cada miembro del equipo debe reforzar los conceptos y los patrones que se utilizan en desarrollos de software en móviles antes de llegar a la reunión.
-* El grupo se va a enfocar primero en la parte funcional y luego en el diseño
-
-
-![image](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/31eb8f00-aae5-4fdb-8901-c58baa569b4f)
 
 
 ## Flujo de trabajo:
