@@ -22,11 +22,58 @@ _**Nota:**_ En caso de no visualizarse el diagrama de clases, por favor ir al si
 ### Diagrama de componentes:
 ![image](https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/d33e6a49-6ddd-46b5-9753-6e8b268b4b1e)
 
+### Diagrama de contexto:
+![Captura de pantalla 2023-11-05 a la(s) 10 20 30 a m](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/99e85d55-ac68-41a8-9b85-72ce37b72e48
+
+### Modelo de GUI:
+
 ## Estrategia de pruebas:
 
-### Pruebas E2E manuales:
+**1. Aplicación Bajo Pruebas** 
 
-### Pruebas unitarias usando Espresso:
+ **1.1. Nombre Aplicación:** Vinilos  
+
+**1.2. Versión:** 1.0 
+
+**1.3. Descripción:** Aplicación móvil que proporciona a coleccionistas aficionados la posibilidad de comprar o intercambiar discos en vinilo nuevos o usados.  
+
+**1.4. Funcionalidades Core: **
+
+* Consultar catálogo de álbumes. 
+
+* Consultar listado de coleccionistas. 
+
+* Consultar listado de artistas. 
+
+* Consultar información detallada de un álbum. 
+
+* Consultar la información detallada de un artista. 
+
+* Consultar información detallada de un coleccionista. 
+
+* Crear un álbum. 
+
+* Asociar tracks con un álbum. 
+
+**1.5. Diagramas de arquitectura**
+
+[**__Ver la sección Diseño arquitectónico del sistema__**](https://github.com/dhenaotoro/app-movil-misw4203/wiki/Sprint_1/_edit#dise%C3%B1o-arquitect%C3%B3nico-del-sistema)
+
+**2. Contexto de la estrategia de pruebas**
+
+**2.1. Objetivos:**
+
+* Desarrollar pruebas automatizadas E2E con la herramienta Kraken en la aplicación móvil de vinilos con el propósito de encontrar posibles errores en la aplicación. 
+
+* Verificar el correcto funcionamiento de las historias de usuario establecidas para el sprint 1: 
+
+    * Consultar catálogo de álbumes. 
+
+    * Consultar listado de coleccionistas. 
+
+* Identificar y reportar posibles errores en la aplicación móvil de vinilos.
+
+**2.2. Duración de la iteración de pruebas:**  
 
 ## Evidencia reunión Lunes 23 de Octubre del 2023
 
