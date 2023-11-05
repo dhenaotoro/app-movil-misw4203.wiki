@@ -23,7 +23,8 @@ _**Nota:**_ En caso de no visualizarse el diagrama de clases, por favor ir al si
 ![image](https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/d33e6a49-6ddd-46b5-9753-6e8b268b4b1e)
 
 ### Diagrama de contexto:
-![Captura de pantalla 2023-11-05 a la(s) 10 20 30 a m](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/99e85d55-ac68-41a8-9b85-72ce37b72e48
+![Captura de pantalla 2023-11-05 a la(s) 10 20 30 a m](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/680faa43-4862-41fe-bfad-eb42cdb5b0cb)
+
 
 ### Modelo de GUI:
 
