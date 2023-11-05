@@ -27,6 +27,9 @@ _**Nota:**_ En caso de no visualizarse el diagrama de clases, por favor ir al si
 
 
 ### Modelo de GUI:
+![Vista de GUI - Moviles - Vinilos](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/dda0a6a9-348c-49bb-ab4c-f1380c6a1d71)
+
+
 
 ## Estrategia de pruebas:
 
