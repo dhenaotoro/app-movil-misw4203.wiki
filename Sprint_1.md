@@ -65,13 +65,9 @@ _**Nota:**_ En caso de no visualizarse el diagrama de clases, por favor ir al si
 
 * Desarrollar pruebas automatizadas E2E con la herramienta Kraken en la aplicación móvil de vinilos con el propósito de encontrar posibles errores en la aplicación. 
 
-* Verificar el correcto funcionamiento de las historias de usuario establecidas para el sprint 1: 
-
-    * Consultar catálogo de álbumes. 
-
-    * Consultar listado de coleccionistas. 
-
-* Identificar y reportar posibles errores en la aplicación móvil de vinilos.
+* Verificar el correcto funcionamiento de las historias de usuario establecidas para el sprint 1( Consultar catálogo de álbumes y Consultar listado de coleccionistas) 
+ 
+* Reportar posibles errores en la aplicación móvil de vinilos en el sistema de reporte de incidentes del repositorio del proyecto.
 
 **2.2. Duración de la iteración de pruebas:**  
 
@@ -107,7 +103,44 @@ No aplica.
 
 A continuación, se describen las técnicas, niveles y tipos de pruebas propuestos para el desarrollo de la estrategia de pruebas.
 
- 
+| Nivel | Tipo | Técnica | Objetivo |
+| ------ | ------ | -------------------- | -------------------- |
+| Integración | Pruebas funcionales de caja blanca | Manuales | Verificar el correcto funcionamiento de las historias de usuario establecidas para el sprint 1( Consultar catálogo de álbumes y Consultar listado de coleccionistas) 
+| Sistema | Pruebas funcionales de caja negra negativas| Automatizadas | Desarrollar pruebas automatizadas E2E con la herramienta Kraken en la aplicación móvil de vinilos con el propósito de encontrar posibles errores en la aplicación.  
+
+**2.5 Distribución de Esfuerzo**
+
+La distribución de esfuerzo entre los miembros del equipo a lo largo de las primeras 4 semanas se detalla a continuación, se resaltan las actividades más importantes de cada semana y luego el esfuerzo en horas en un diagrama de Gantt: 
+
+* Inception 
+
+    * Creación del repositorio. 
+
+    * Definición de las reglas de trabajo. 
+
+    * Identificación de las 8 historias de usuario que serán abordadas en los próximos 3 sprints. 
+
+    * Desarrollo de prototipos para la aplicación móvil de vinilos. 
+
+    * Realización de una retrospectiva utilizando la metodología Starfish. 
+
+* Iteración 1
+
+    * Carga del APK listo para la instalación. 
+
+    * Desarrollo de las historias de usuario 'Consultar listado de álbumes' y 'Consultar catálogo de coleccionistas'. 
+
+    * Diseño arquitectónico. 
+
+    * Definición de la estrategia de pruebas. 
+
+![Captura de pantalla 2023-11-05 a la(s) 10 57 55 a m](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/2b9c39e4-a65d-40ce-9323-3a30ae76026e)
+
+**3. Ejecución de pruebas**
+
+
+**4. Resultados de pruebas**
+
 
 ## Evidencia reunión Lunes 23 de Octubre del 2023
 
