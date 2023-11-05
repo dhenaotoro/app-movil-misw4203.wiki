@@ -163,6 +163,8 @@ public class AlbumTest {
 
 
 **4. Resultados de pruebas**
+![Captura de pantalla 2023-11-05 a la(s) 3 40 20 p m](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/5b16d79d-43af-494a-b9e1-e697b69a307d)
+
 
 
 ## Evidencia reunión Lunes 23 de Octubre del 2023
