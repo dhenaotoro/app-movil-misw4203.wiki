@@ -1,4 +1,4 @@
-# Semana 3 - Semana 4 (Sprint 1)
+# Semana 4 - Semana 5 (Sprint 2)
 
 ## Retrospectiva
 
@@ -6,8 +6,11 @@ El link de la retrospectiva se puede encontrar [**__aquí__**](https://miro.com/
 
 ![Captura de pantalla 2023-10-26 a la(s) 5 52 10 p m](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/08419b36-9f30-4165-97a9-f47b1d5e474d)
 
-![Captura de pantalla 2023-10-26 a la(s) 5 48 07 p m](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/c28e67ea-9ae8-422c-9bb2-a8fd93ff46a0)
-![Captura de pantalla 2023-10-26 a la(s) 5 48 38 p m](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/99603a9d-317e-450a-9b8a-ccd89d7fbe1c)
+![Captura de pantalla 2023-11-08 a la(s) 7 26 55 p m](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/4242d583-1082-47fd-a1b9-3070b342d2d8)
+
+
+![Captura de pantalla 2023-11-08 a la(s) 7 26 32 p m](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/f8c2babb-8f18-401b-8fa8-6d60423bb600)
+
 
 ## Diseño arquitectónico del sistema
 
@@ -194,27 +197,7 @@ public class CollectorTest {
 * Resultados coleccionistas
 ![Captura de pantalla 2023-11-05 a la(s) 5 09 57 p m](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/850aa457-a69d-4ec6-9ee4-ba8811ad1106)
 
-
-## Evidencia reunión Lunes 23 de Octubre del 2023
-
-### Participantes: 
-
-- Diego Martin. 
-- Iván Sánchez. 
-- Sebastian Pineda. 
-- Daniel Henao. 
-
-### Resumen de bitácora:
-
-* Se revisan las tareas correspondientes a la tercera semana.
-* Cada miembro del equipo debe empezar a realizar los tutoriales de la semana para que sirvan de documentación y entrenamiento para el desarrollo de las HU que toca realizar en el sprint 1.
-* Se distribuyen las tareas correspondientes entre cada miembro del equipo para empezar a trabajar en esta semana.
-* Cada miembro del equipo debe empezar a desplegar el backend en su máquina local. 
-* En nuestra reunión de los jueves cada integrante hace un resumen de lo visto en la semana y se discuten las dudas si es el caso.
-
-![image (2)](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/cd52b8bd-049a-43b1-99ff-06281b883cc5)
-
-## Evidencia reunión Lunes 30 de Octubre del 2023
+## Evidencia reunión Lunes 6 de Noviembre del 2023
 
 ### Participantes: 
 
@@ -222,12 +205,14 @@ public class CollectorTest {
 - Iván Sánchez. 
 - Sebastian Pineda. 
 - Daniel Henao. 
+![image](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/0bf47820-a850-4a84-84a8-bad4483dade6)
 
 ### Resumen de bitácora:
 
-* Vamos a empezar a realizar pair programming para realizar las dos primeras historias de usuario desde el día martes.
-* Cada miembro del equipo debe reforzar los conceptos y los patrones que se utilizan en desarrollos de software en móviles antes de llegar a la reunión.
-* El grupo se va a enfocar primero en la parte funcional y luego en el diseño
+* Vamos a empezar con la HU consultar listado de artistas para el sprint 2.
+* Cada miembro del equipo debe reforzar los conceptos relacionados con la estrategia de pruebas en aplicaciones móviles.
+* Se van arreglar los conflictos que tenemos entre la rama develop y main.
 
 
-![image](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/31eb8f00-aae5-4fdb-8901-c58baa569b4f)
+
+
