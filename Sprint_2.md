@@ -111,7 +111,7 @@ A continuación, se describen las técnicas, niveles y tipos de pruebas propuest
 
 | Nivel | Tipo | Técnica | Objetivo |
 | ------ | ------ | -------------------- | -------------------- |
-| Integración | Pruebas funcionales de caja blanca | Manuales | Verificar el correcto funcionamiento de las historias de usuario establecidas para el sprint 1( Consultar catálogo de álbumes y Consultar listado de coleccionistas) 
+| Integración | Pruebas funcionales de caja blanca | Manuales | Verificar el correcto funcionamiento de las historias de usuario establecidas para el sprint 2(Consultar listado de artistas, detalle de cada artista y detalle de los coleccionistas) 
 | Sistema | Pruebas funcionales de caja negra negativas| Automatizadas | Desarrollar pruebas automatizadas E2E con la herramienta Espresso en la aplicación móvil de vinilos con el propósito de encontrar posibles errores en la aplicación.  
 
 **2.5 Distribución de Esfuerzo**
@@ -139,6 +139,18 @@ La distribución de esfuerzo entre los miembros del equipo a lo largo de las pri
     * Diseño arquitectónico. 
 
     * Definición de la estrategia de pruebas. 
+
+
+* Iteración 2
+
+    * Carga del APK listo para la instalación. 
+
+    * Desarrollo de las historias de usuario 'Consultar listado de artistas', 'Consultar la información detallada de un artista' y 'Consultar la información detallada de un coleccionista'. 
+
+    * Ajustes diseño arquitectónico si es el caso.
+
+    * Definición de la estrategia de pruebas. 
+
 
 ![Captura de pantalla 2023-11-05 a la(s) 10 57 55 a m](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/2b9c39e4-a65d-40ce-9323-3a30ae76026e)
 
