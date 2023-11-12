@@ -144,7 +144,7 @@ La distribución de esfuerzo entre los miembros del equipo a lo largo de las pri
 
 **3. Ejecución de pruebas**
 
-A continuación se describen los códigos que se ejecutaron usando Espresso para validar el listado de álbumes y coleccionistas.
+A continuación se describen los códigos que se ejecutaron usando Espresso para validar el listado de álbumes, coleccionistas y artistas.
 
 * Test álbumes
 
@@ -187,6 +187,26 @@ public class CollectorTest {
 }
 ```
 
+* Test artistas
+
+```
+public class ArtistaTest {
+    @Rule
+    public ActivityScenarioRule<MainActivity> activityRule = new ActivityScenarioRule<>(MainActivity.class);
+
+    @Test
+    public void testCollectorMenuItem() {
+        // Abre el icono de navegación de la izquierda
+        onView(ViewMatchers.withId(R.id.drawer_layout)).perform(DrawerActions.open());
+
+        // Encontrar y hacer clikc en el elemento que corresponde a los artistas ID nav_gallery.
+        ViewInteraction navSlideshowItem = onView(ViewMatchers.withId(R.id.nav_gallery))
+                .check(ViewAssertions.matches(ViewMatchers.isDisplayed()))
+                .perform(ViewActions.click());
+    }
+}
+
+```
 **4. Resultados de pruebas**
 
 * Resultados álbumes
@@ -195,6 +215,10 @@ public class CollectorTest {
 
 * Resultados coleccionistas
 ![Captura de pantalla 2023-11-05 a la(s) 5 09 57 p m](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/850aa457-a69d-4ec6-9ee4-ba8811ad1106)
+
+* Resultados artistas
+
+<img width="1623" alt="Captura de pantalla 2023-11-12 a la(s) 8 23 26 a m" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/7184af2e-ccca-450d-bb33-7f23e0c97348">
 
 
 ## Evidencia reunión Lunes 6 de Noviembre del 2023
