@@ -29,8 +29,8 @@ _**Nota:**_ En caso de no visualizarse el diagrama de clases, por favor ir al si
 
 
 ### Modelo de GUI:
-![Vista de GUI - Moviles - Vinilos](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/dda0a6a9-348c-49bb-ab4c-f1380c6a1d71)
 
+![Vista de GUI - Moviles - Vinilos](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/43c35ef0-a0e8-4980-8471-b61db331ef53)
 
 
 ## Estrategia de pruebas:
@@ -71,7 +71,7 @@ _**Nota:**_ En caso de no visualizarse el diagrama de clases, por favor ir al si
 
 * Desarrollar pruebas automatizadas E2E con la herramienta Espresso en la aplicación móvil de vinilos con el propósito de encontrar posibles errores en la aplicación. 
 
-* Verificar el correcto funcionamiento de las historias de usuario establecidas para el sprint 1( Consultar catálogo de álbumes y Consultar listado de coleccionistas) 
+* Verificar el correcto funcionamiento de las historias de usuario establecidas para el sprint 2( Consultar listado de artistas, información detallada de un artista, información detallada de un coleccionista)
  
 * Reportar posibles errores en la aplicación móvil de vinilos en el sistema de reporte de incidentes del repositorio del proyecto.
 
