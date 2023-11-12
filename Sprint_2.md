@@ -151,8 +151,8 @@ La distribución de esfuerzo entre los miembros del equipo a lo largo de las pri
 
     * Definición de la estrategia de pruebas. 
 
+<img width="1233" alt="Captura de pantalla 2023-11-12 a la(s) 8 33 56 a m" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/3c9be38d-eee4-43dc-88b7-9583303cdc2d">
 
-![Captura de pantalla 2023-11-05 a la(s) 10 57 55 a m](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/2b9c39e4-a65d-40ce-9323-3a30ae76026e)
 
 **3. Ejecución de pruebas**
 
