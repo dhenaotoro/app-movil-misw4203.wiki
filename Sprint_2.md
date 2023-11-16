@@ -234,6 +234,63 @@ public class ArtistaTest {
 
 ## Reporte Perfilamiento Aplicación Vinilos
 
+Para realizar el perfilamiento de la aplicación se definieron los siguientes escenarios de exploración.
+
+* **Escenario 1: Listado de Coleccionistas**
+
+**Paso 1.** Vamos a correr un script en Python el cual va a enviar varios Post Requests para tener un mayor cantidad de registros y mirar como se comporta la aplicación cuando tiene que leer del backend un gran volumen de información.
+**Paso 2.** Vamos a ejecutar el profiler desde Android Studio y analizar el consumo de la memoria RAM, CPU, Red y Energía.
+**Paso 3.** IR al menu de coleccionistas, esperar la carga de todos los coleccionistas y empezar a realizar scroll para visualizar todos los registros que nos traiga del backend.
+
+* **Procedimiento Escenario 1**
+
+1. Ejecutar el siguiente script en python para tener un mayor volumen de datos random de coleccionistas
+
+```
+import requests
+import random
+import json
+
+
+api_url = "http://web-ivandsanchezc.cloud.okteto.net/collectors"
+
+
+sample_data = {
+    "name": "Jaime Andrés Monsalve",
+    "telephone": "3102178976",
+    "email": "j.monsalve@gmail.com"
+}
+
+
+def generate_random_data():
+    random_name = "User" + str(random.randint(1, 1000))
+    random_telephone = str(random.randint(1000000000, 9999999999))
+    random_email = f"user{random.randint(1, 1000)}@example.com"
+
+    return {
+        "name": random_name,
+        "telephone": random_telephone,
+        "email": random_email
+    }
+
+num_records = 1000
+
+
+for _ in range(num_records):
+    random_data = generate_random_data()
+
+    payload = {**sample_data, **random_data}
+
+
+    response = requests.post(api_url, json=payload)
+
+    print(f"Status Code: {response.status_code}, Response: {response.text}")
+
+```
+
+<img width="967" alt="Captura de pantalla 2023-11-16 a la(s) 5 23 44 p m" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/566d56a1-b6c4-4451-ae7b-259b416a439d">
+
+
 
 ## Evidencia reunión Lunes 6 de Noviembre del 2023
 
