@@ -240,7 +240,7 @@ Para realizar el perfilamiento de la aplicación se definieron los siguientes es
 
 **Paso 1.** Vamos a correr un script en Python el cual va a enviar varios Post Requests para tener un mayor cantidad de registros y mirar como se comporta la aplicación cuando tiene que leer del backend un gran volumen de información.
 **Paso 2.** Vamos a ejecutar el profiler desde Android Studio y analizar el consumo de la memoria RAM, CPU, Red y Energía.
-**Paso 3.** IR al menu de coleccionistas, esperar la carga de todos los coleccionistas y empezar a realizar scroll para visualizar todos los registros que nos traiga del backend.
+**Paso 3.** Ir al menu de coleccionistas, y por tres minutos empezar a realizar scroll para visualizar todos los registros que nos traiga del backend.
 
 * **Procedimiento Escenario 1**
 
