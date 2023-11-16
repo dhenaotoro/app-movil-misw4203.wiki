@@ -238,8 +238,10 @@ Para realizar el perfilamiento de la aplicación se definieron los siguientes es
 
 * **Escenario 1: Listado de Coleccionistas**
 
-**Paso 1.** Vamos a correr un script en Python el cual va a enviar varios Post Requests para tener un mayor cantidad de registros y mirar como se comporta la aplicación cuando tiene que leer del backend un gran volumen de información.
-**Paso 2.** Vamos a ejecutar el profiler desde Android Studio y analizar el consumo de la memoria RAM, CPU, Red y Energía.
+**Paso 1.** Correr un script en Python el cual va a enviar varios Post Requests al backend para tener un mayor cantidad de registros y mirar como se comporta la aplicación cuando tiene que leer del backend un gran volumen de información.
+
+**Paso 2.** Ejecutar el profiler desde Android Studio y analizar el consumo de la memoria RAM, CPU, Red y Energía.
+
 **Paso 3.** Ir al menu de coleccionistas, y por tres minutos empezar a realizar scroll para visualizar todos los registros que nos traiga del backend.
 
 * **Procedimiento Escenario 1**
@@ -290,6 +292,10 @@ for _ in range(num_records):
 
 <img width="967" alt="Captura de pantalla 2023-11-16 a la(s) 5 23 44 p m" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/566d56a1-b6c4-4451-ae7b-259b416a439d">
 
+2. Ejecutar el profiler desde Android Studio
+
+ 
+![Captura de pantalla 2023-11-16 a la(s) 6 20 22 p m](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/8d8df172-91c0-40cb-9e26-63e1658cb2ee)
 
 
 ## Evidencia reunión Lunes 6 de Noviembre del 2023
