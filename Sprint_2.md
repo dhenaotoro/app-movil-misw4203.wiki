@@ -242,11 +242,11 @@ Para realizar el perfilamiento de la aplicación se definieron los siguientes es
 
 **Paso 2.** Ejecutar el profiler desde Android Studio y analizar el consumo de la memoria RAM, CPU, Red y Energía.
 
-**Paso 3.** Ir al menu de coleccionistas, y por tres minutos empezar a realizar scroll para visualizar todos los registros que nos traiga del backend.
+**Paso 3.** Ir al menu de coleccionistas, y por **tres minutos** empezar a realizar scroll para visualizar todos los registros que nos traiga del backend.
 
-* **Procedimiento Escenario 1**
+* **Procedimientos y Resultados Escenario 1**
 
-1. Ejecutar el siguiente script en python para tener un mayor volumen de datos random de coleccionistas
+1. Se ejecutó el siguiente script en python para tener un mayor volumen de datos random de coleccionistas
 
 ```
 import requests
@@ -296,6 +296,7 @@ for _ in range(num_records):
 
  
 ![Captura de pantalla 2023-11-16 a la(s) 6 20 22 p m](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/8d8df172-91c0-40cb-9e26-63e1658cb2ee)
+
 
 
 ## Evidencia reunión Lunes 6 de Noviembre del 2023
