@@ -232,6 +232,8 @@ public class ArtistaTest {
 
 <img width="1623" alt="Captura de pantalla 2023-11-12 a la(s) 8 23 26 a m" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/7184af2e-ccca-450d-bb33-7f23e0c97348">
 
+## Reporte Perfilamiento Aplicación Vinilos
+
 
 ## Evidencia reunión Lunes 6 de Noviembre del 2023
 
