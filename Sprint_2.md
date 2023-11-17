@@ -253,16 +253,13 @@ import requests
 import random
 import json
 
-
 api_url = "http://web-ivandsanchezc.cloud.okteto.net/collectors"
-
 
 sample_data = {
     "name": "Jaime Andrés Monsalve",
     "telephone": "3102178976",
     "email": "j.monsalve@gmail.com"
 }
-
 
 def generate_random_data():
     random_name = "User" + str(random.randint(1, 1000))
@@ -277,17 +274,12 @@ def generate_random_data():
 
 num_records = 1000
 
-
 for _ in range(num_records):
     random_data = generate_random_data()
 
     payload = {**sample_data, **random_data}
-
-
     response = requests.post(api_url, json=payload)
-
     print(f"Status Code: {response.status_code}, Response: {response.text}")
-
 ```
 
 <img width="967" alt="Captura de pantalla 2023-11-16 a la(s) 5 23 44 p m" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/566d56a1-b6c4-4451-ae7b-259b416a439d">
