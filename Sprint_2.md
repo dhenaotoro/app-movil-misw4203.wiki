@@ -302,6 +302,13 @@ Los hilos involucrados que más consumen CPU como se describe en la siguiente im
 
 ![Captura de pantalla 2023-11-17 a la(s) 1 38 44 p m](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/9b489938-43d8-49cd-a379-a00493297d7e)
 
+Para el consumo de memoria usada por el código (verde claro) nunca supero los 96 MB, solo se observaron unos picos al principio de la aplicación de un salto de 32MB a 64MB y otra subida que se debió a que empezamos a grabar el Heap Dump, por lo que esos dos incrementos en memoria es algo que se tenía previsto obtener durante el perfilamiento.
+
+![Captura de pantalla 2023-11-17 a la(s) 1 56 40 p m](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/60eedb46-4194-432f-a264-c4bf42401dd8)
+
+En la siguiente imagen se describen los resultados obtenidos relacionados con el número de objetos creados y el tamaño que ocupan en memoria. Se puede observar que los objetos collector y collector fragment son los que más ocuparon memoria durante el escenario de ejecución.
+
+![Captura de pantalla 2023-11-17 a la(s) 1 57 35 p m](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/89a271b7-8b3c-4d7b-a2ba-6bcf71341da1)
 
 ## Evidencia reunión Lunes 6 de Noviembre del 2023
 
