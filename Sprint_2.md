@@ -292,11 +292,15 @@ for _ in range(num_records):
 
 <img width="967" alt="Captura de pantalla 2023-11-16 a la(s) 5 23 44 p m" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/566d56a1-b6c4-4451-ae7b-259b416a439d">
 
-2. Ejecutar el profiler desde Android Studio
+2. Resultados obtenidos luego de ejecutar el profiler desde Android Studio
 
+Al iniciar la aplicación y el perfilamiento se observa cuando se crea el MainActivity y se evidencia un ligero aumento en el consumo de CPU y memoria, esto debido a la consulta que tiene que realizar la aplicación en el backend de todos los coleccionistas que previamente cargamos con el script de Python.
  
-![Captura de pantalla 2023-11-16 a la(s) 6 20 22 p m](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/8d8df172-91c0-40cb-9e26-63e1658cb2ee)
+![Captura de pantalla 2023-11-17 a la(s) 1 27 29 p m](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/2b5be196-b024-4cae-94b1-6278aa788958)
 
+Los hilos involucrados que más consumen CPU como se describe en la siguiente imagen es el hilo principal denominado **_movil_misw4203** que interviene de forma paulatina en varios momentos del perfilamiento y en cada interacción siempre genera que el uso de la CPU este por arriba del 50%. El otro hilo que observamos también influye en el uso de la CPU es el denominado **RenderThread** que tiene como responsabilidad construir la interfaz gráfica, por lo tanto para el escenario que estamos probando era de esperarse ver un consumo de este hilo. Por último vemos que el otro Thread que también influye en el consumo y rendimiento de la CPU es el **Jit thread pool** que de acuerdo a la documentación encontrada este hilo es encargado de mejorar el rendimiento de las aplicaciones cuando se tienen tareas concurrentes. 
+
+![Captura de pantalla 2023-11-17 a la(s) 1 38 44 p m](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/9b489938-43d8-49cd-a379-a00493297d7e)
 
 
 ## Evidencia reunión Lunes 6 de Noviembre del 2023
