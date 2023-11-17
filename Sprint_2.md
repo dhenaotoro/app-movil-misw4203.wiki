@@ -1,5 +1,7 @@
 # Semana 4 - Semana 5 (Sprint 2)
 
+# Documentación
+
 ## Retrospectiva
 
 El link de la retrospectiva se puede encontrar [**__aquí__**](https://miro.com/app/board/uXjVNVsJGYc=/)
@@ -10,6 +12,23 @@ El link de la retrospectiva se puede encontrar [**__aquí__**](https://miro.com/
 
 
 ![Captura de pantalla 2023-11-08 a la(s) 7 26 32 p m](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/f8c2babb-8f18-401b-8fa8-6d60423bb600)
+
+## Cálculo y gráficas de velocidad iteración 1
+
+A continuación, se describe el cálculo y gráfica de velocidad respecto a las historias desarrolladas en el sprint 1
+
+**Historia base (Catálogo de Albumes)**
+
+![Captura de pantalla 2023-11-17 a la(s) 6 35 01 p m](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/7663d875-8ce9-4f0f-82f9-c8bb48f4ef72)
+
+**Cálculo de velocidad**
+
+![Captura de pantalla 2023-11-17 a la(s) 6 36 56 p m](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/2d2f8087-fa7c-4a36-a5b2-5284ee360759)
+
+**Gráfica de velocidad iteración 1**
+
+![image (1)](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/53117302-1d04-4ad6-8329-5939730ff392)
+
 
 ## Diseño arquitectónico del sistema
 
