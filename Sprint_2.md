@@ -318,7 +318,12 @@ El hilo principal _movil_misw4203 y el RenderThread, que influyen en el consumo 
 - Sebastian Pineda. 
 - Daniel Henao. 
 
+![image](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/3fa0a14a-4285-4fc3-ac7f-7ee49b9a33e1)
 
+### Resumen de bitácora:
+
+* Cada miembro del equipo va a revisar las microoptimizaciones que se pueden realizar el código.
+* Proponer escenarios de perfilamiento para la aplicación de móviles.
 
 ## Evidencia reunión Lunes 6 de Noviembre del 2023
 
