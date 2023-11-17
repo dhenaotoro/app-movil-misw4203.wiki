@@ -310,6 +310,13 @@ En la siguiente imagen se describen los resultados obtenidos relacionados con el
 
 ![Captura de pantalla 2023-11-17 a la(s) 1 57 35 p m](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/89a271b7-8b3c-4d7b-a2ba-6bcf71341da1)
 
+Para concluir el escenario 1 de listado de coleccionistas,  a pesar de observarse un ligero aumento en el consumo de CPU y memoria al iniciar la aplicación, estos incrementos se mantuvieron dentro de límites manejables y previsibles. La consulta al backend a pesar que tenía una gran cantidad de registros para cargar los coleccionistas no generó picos excesivos en el consumo de recursos.
+
+Es también importante destacar que el consumo de memoria se mantuvo por debajo de los 96 MB, este comportamiento sugiere que la aplicación no requiere de una gran cantidad de memoria para listar los coleccionistas.
+
+El hilo principal _movil_misw4203 y el RenderThread, que influyen en el consumo de CPU, la observación al respecto es que estos cumplen con sus funciones específicas sin generar un uso excesivo de recursos.
+
+
 ## Evidencia reunión Lunes 6 de Noviembre del 2023
 
 ### Participantes: 
