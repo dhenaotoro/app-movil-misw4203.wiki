@@ -300,7 +300,8 @@ Para el consumo de memoria usada por el código (verde claro) nunca supero los 9
 
 En la siguiente imagen se describen los resultados obtenidos relacionados con el número de objetos creados y el tamaño que ocupan en memoria. Se puede observar que los objetos collector y collector fragment son los que más ocuparon memoria durante el escenario de ejecución.
 
-![Captura de pantalla 2023-11-17 a la(s) 1 57 35 p m](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/89a271b7-8b3c-4d7b-a2ba-6bcf71341da1)
+<img width="1342" alt="Captura de pantalla 2023-11-17 a la(s) 2 27 32 p m" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/7982add6-c2cb-4dda-9d71-1809d33bdc6e">
+
 
 Para concluir el escenario 1 de listado de coleccionistas,  a pesar de observarse un ligero aumento en el consumo de CPU y memoria al iniciar la aplicación, estos incrementos se mantuvieron dentro de límites manejables y previsibles. La consulta al backend a pesar que tenía una gran cantidad de registros para cargar los coleccionistas no generó picos excesivos en el consumo de recursos.
 
