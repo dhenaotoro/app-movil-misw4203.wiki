@@ -309,6 +309,16 @@ Es también importante destacar que el consumo de memoria se mantuvo por debajo 
 
 El hilo principal _movil_misw4203 y el RenderThread, que influyen en el consumo de CPU, la observación al respecto es que estos cumplen con sus funciones específicas sin generar un uso excesivo de recursos.
 
+## Evidencia reunión Lunes 13 de Noviembre del 2023
+
+### Participantes: 
+
+- Diego Martin. 
+- Iván Sánchez. 
+- Sebastian Pineda. 
+- Daniel Henao. 
+
+
 
 ## Evidencia reunión Lunes 6 de Noviembre del 2023
 
