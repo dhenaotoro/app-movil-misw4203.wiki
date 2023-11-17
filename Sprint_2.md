@@ -29,6 +29,10 @@ A continuación, se describe el cálculo y gráfica de velocidad respecto a las 
 
 ![image (1)](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/53117302-1d04-4ad6-8329-5939730ff392)
 
+**Reflexión de la estimación de la iteración 1**
+
+Seleccionamos como historia de usuario base consultar catálogo de álbumes, calculamos la velocidad del equipo y durante el desarrollo de la iteración 1, de acuerdo a lo reportado en el tablero del equipo, cumplimos con la expectativa de las historias de usuarios pactadas para el sprint 1 sin evidenciar desviaciones. 
+
 
 ## Diseño arquitectónico del sistema
 
