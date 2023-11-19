@@ -305,7 +305,7 @@ Los parámetros de entrada que utilizamos para ejecutar las pruebas en Firebase 
 
 * **Video de Pruebas**
 
-El video con los registros realizados por Firebase se pueden observar [**__Aquí__**](https://uniandes-my.sharepoint.com/:v:/r/personal/id_sanchez2_uniandes_edu_co/Documents/Ingenier%C3%ADa%20de%20Software%20Aplicaciones%20M%C3%B3viles/Semana%206/[web-build_20231119_b393_redfin-30-en_US-portrait_video.mp4](https://uniandes-my.sharepoint.com/:v:/r/personal/id_sanchez2_uniandes_edu_co/Documents/Ingenier%C3%ADa%20de%20Software%20Aplicaciones%20M%C3%B3viles/Semana%206/web-build_20231119_b393_redfin-30-en_US-portrait_video.mp4?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=PKMXlg)?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=PKMXlg)
+El video con los registros realizados por Firebase se pueden observar [**__Aquí__**](https://uniandes-my.sharepoint.com/personal/id_sanchez2_uniandes_edu_co/_layouts/15/stream.aspx?id=%2Fpersonal%2Fid%5Fsanchez2%5Funiandes%5Fedu%5Fco%2FDocuments%2FIngenier%C3%ADa%20de%20Software%20Aplicaciones%20M%C3%B3viles%2FSemana%206%2Fweb%2Dbuild%5F20231119%5Fb393%5Fredfin%2D30%2Den%5FUS%2Dportrait%5Fvideo%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview)
 
 ## Reporte Perfilamiento Aplicación Vinilos
 
