@@ -307,6 +307,13 @@ Los parámetros de entrada que utilizamos para ejecutar las pruebas en Firebase 
 
 El video con los registros realizados por Firebase se pueden observar [**__Aquí__**](https://uniandes-my.sharepoint.com/personal/id_sanchez2_uniandes_edu_co/_layouts/15/stream.aspx?id=%2Fpersonal%2Fid%5Fsanchez2%5Funiandes%5Fedu%5Fco%2FDocuments%2FIngenier%C3%ADa%20de%20Software%20Aplicaciones%20M%C3%B3viles%2FSemana%206%2Fweb%2Dbuild%5F20231119%5Fb393%5Fredfin%2D30%2Den%5FUS%2Dportrait%5Fvideo%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview)
 
+* **Rendimiento**
+
+<img width="1261" alt="Captura de pantalla 2023-11-19 a la(s) 7 54 49 a m" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/925be7dd-7241-42c4-bd02-4a5bba5dc554">
+
+<img width="1235" alt="Captura de pantalla 2023-11-19 a la(s) 7 54 30 a m" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/d63e6c67-6df4-4f62-9477-7d1ced4a635a">
+
+
 ## Reporte Perfilamiento Aplicación Vinilos
 
 Para realizar el perfilamiento de la aplicación se definieron los siguientes escenarios de exploración.
