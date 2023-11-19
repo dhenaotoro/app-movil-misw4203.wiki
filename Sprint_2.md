@@ -31,8 +31,7 @@ A continuación, se describe el cálculo y gráfica de velocidad respecto a las 
 
 **Reflexión de la estimación de la iteración 1**
 
-Seleccionamos como historia de usuario base consultar catálogo de álbumes, calculamos la velocidad del equipo y durante el desarrollo de la iteración 1, de acuerdo a lo reportado en el tablero del equipo, cumplimos con la expectativa de las historias de usuarios pactadas para el sprint 1 sin evidenciar desviaciones. 
-
+Seleccionamos como historia de usuario base la consulta del catálogo de álbumes. Posteriormente, calculamos la velocidad del equipo y, durante el desarrollo de la iteración 1, según lo reportado en el tablero, el equipo logro cumplir de manera exitosa con las expectativas establecidas para las historias de usuarios acordadas en el sprint 1, sin evidenciar desviaciones significativas. 
 
 ## Diseño arquitectónico del sistema
 
