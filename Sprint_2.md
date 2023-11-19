@@ -443,6 +443,14 @@ En cuanto al consumo de hilos, se puede observar en las siguientes tres imágene
 
 ![Captura de pantalla 2023-11-19 a la(s) 3 36 16 p m](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/3fe5ba5f-b283-4a33-bdc1-a0a45ef8b685)
 
+El consumo de memoria comparada con el escenario 1 se puede visualizar que en este escenario perfilando el total de la aplicación y recorriendo varias actividades, el consumo de memoria fue más elevado. Se puede observar que no solamente hubo un aumento significativo al momento de iniciar la aplicación pero hubo también varios aumentos significativos al momento de cambiar y visualizar el detalle de varias actividades, en este escenario hubo momentos en que el consumo de memoria llego aproximadamente a los 100MB.
+
+![Captura de pantalla 2023-11-19 a la(s) 3 50 27 p m](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/28c6c0f9-b963-451a-9c01-27ae6d818d68)
+
+
+
+
+
 
 
 ## Evidencia reunión Lunes 13 de Noviembre del 2023
