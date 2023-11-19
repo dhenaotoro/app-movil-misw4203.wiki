@@ -455,6 +455,15 @@ Para concluir, el escenario 2 tuvo un ligero aumento en los recursos, especialme
 
 ## Micro-optimizaciones
 
+Se realizó el lint performance para revisar principalmente las recomendaciones de rendimiento y analizar recursos que no se estén utilizando en la aplicación, el reporte inicial describe 20 warnings que se describen a conitnuación:
+
+<img width="1623" alt="Captura de pantalla 2023-11-19 a la(s) 5 59 00 p m" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/b223ee38-5485-4663-8aef-8d674c7df9b4">
+
+Luego de analizar las recomendaciones de rendimiento de Lint, se borraron varios recursos que no estaban siendo utilizados, no se borraron todos los recursos que salieron en el reporte porque si están siendo referenciados y si se eliminan no se puede ejecutar la aplicación de vinilos. A continuación se ve el reporte de Lint luego de realizar los ajustes de rendimiento. Se paso de 20 a 11 warnings.
+
+<img width="871" alt="Captura de pantalla 2023-11-19 a la(s) 6 47 48 p m" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/09ed8bbc-af8b-4672-8f4f-f272102fe44a">
+
+
 ## Evidencia reunión Lunes 13 de Noviembre del 2023
 
 ### Participantes: 
