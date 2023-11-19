@@ -289,7 +289,7 @@ public class CollectorDetailTest {
 
 <img width="1607" alt="Captura de pantalla 2023-11-18 a la(s) 8 33 29 p m" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/4ce52600-10f9-438f-b2d8-0dec47c72213">
 
-A continuación se describen los resultados obtenidos ejecutando en Firebase pruebas tipo Robo sobre el APK de la aplicación de vinilos.
+A continuación se describen los resultados obtenidos ejecutando en **Firebase** pruebas tipo Robo sobre el APK de la aplicación de vinilos.
 
 Los parámetros de entrada que utilizamos para ejecutar las pruebas en Firebase fueron las siguientes:
 
