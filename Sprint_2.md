@@ -431,7 +431,7 @@ El hilo principal _movil_misw4203 y el RenderThread, que influyen en el consumo 
 
 1. Resultados obtenidos luego de ejecutar el profiler desde Android Studio
 
-En los puntos rojos que se describen en la parte superior de la gráfica se puede observar las diferentes actividades que se ejecutaron durante el perfilamiento, iniciando con la Main Activity, se muestra que en repetidas ocaciones cuando se cambiaba de actividad se paraba la actividad principal e iniciaba las siguientes actividades tales como **ArtistDetailActivity** y **CollectorDetailActivity**. Al igual que el escenario anterior se ve un incremento en los primeros 15 segundos de la memoria, CPU y energía lo cual es algo que se espera cuando se inicia la aplicación. 
+En los puntos rojos que se describen en la parte superior de la gráfica se puede observar las diferentes actividades que se ejecutaron durante el perfilamiento, iniciando con la Main Activity, se muestra que en repetidas ocaciones cuando se cambiaba de actividad se paraba la actividad principal e iniciaba las siguientes actividades tales como **ArtistDetailActivity** y **CollectorDetailActivity**. Al igual que el escenario anterior se ve un incremento en los primeros 15 segundos de la memoria, CPU y energía lo cual es algo que se espera cuando se inicia la aplicación. El incremento que se ve en la siguiente imagen en CPU, memoria y energía se debe a que se empezó a capturar desde el profiler el Heap Dump en la memoria.
 
 <img width="1341" alt="Captura de pantalla 2023-11-19 a la(s) 3 27 17 p m" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/7c1f3c1d-b029-4a92-b771-d9a26673214d">
 
