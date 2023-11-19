@@ -138,7 +138,7 @@ A continuación, se describen las técnicas, niveles y tipos de pruebas propuest
 | ------ | ------ | -------------------- | -------------------- |
 | Integración | Pruebas funcionales de caja blanca | Manuales | Verificar el correcto funcionamiento de las historias de usuario establecidas para el sprint 2(Consultar listado de artistas, detalle de cada artista y detalle de los coleccionistas) 
 | Sistema | Pruebas funcionales de caja negra negativas| Automatizadas | Desarrollar pruebas automatizadas E2E con la herramienta Espresso en la aplicación móvil de vinilos con el propósito de encontrar posibles errores en la aplicación.
-| Sistema | Pruebas funcionales de caja negra negativas| Automatizadas | Desarrollar pruebas automatizadas tipo Robo con Firebase en la aplicación móvil de vinilos con el propósito de encontrar posibles errores en la aplicación.  
+| Sistema | Pruebas funcionales de caja negra negativas| Automatizadas | Desarrollar pruebas de reconocimiento tipo Robo con Firebase en la aplicación móvil de vinilos con el propósito de encontrar posibles errores en la aplicación.  
 
 **2.5 Distribución de Esfuerzo**
 
@@ -453,7 +453,7 @@ En la siguiente imagen se describen los resultados obtenidos relacionados con el
 
 Para concluir, el escenario 2 tuvo un ligero aumento en los recursos, especialmente en la memoria pero manteniendo límites manejables y previsibles y un comportamiento muy similar como era de esperarse al escenario 1 al consumo de los hilos y objetos utilizados. 
 
-## Microoptimizaciones
+## Micro-optimizaciones
 
 ## Evidencia reunión Lunes 13 de Noviembre del 2023
 
