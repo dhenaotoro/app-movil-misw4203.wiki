@@ -429,6 +429,8 @@ El hilo principal _movil_misw4203 y el RenderThread, que influyen en el consumo 
 
 * **Procedimientos y Resultados Escenario 2**
 
+1. Resultados obtenidos luego de ejecutar el profiler desde Android Studio
+
 ## Evidencia reunión Lunes 13 de Noviembre del 2023
 
 ### Participantes: 
