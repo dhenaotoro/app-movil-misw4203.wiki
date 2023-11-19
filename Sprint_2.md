@@ -273,6 +273,29 @@ public class CollectorDetailTest {
 
 * **Test historia de usuario detalle de artista**
 
+```
+public class ArtistaDetailTest {
+    @Rule
+    public ActivityScenarioRule<MainActivity> activityRule = new ActivityScenarioRule<>(MainActivity.class);
+
+    @Test
+    public void testArtistaDetail() {
+        // Abre el icono de navegación de la izquierda
+        onView(withId(R.id.drawer_layout)).perform(DrawerActions.open());
+
+        // Encontrar y hacer clikc en el elemento que corresponde al artista ID nav_slideshow.
+        ViewInteraction navSlideshowItem = onView(withId(R.id.nav_gallery))
+                .check(ViewAssertions.matches(isDisplayed()))
+                .perform(click());
+
+        // Haga click en la primera imagen del RecyclerView de Artistas
+        onView(withId(R.id.artistRecyclerView))
+                .perform(RecyclerViewActions.actionOnItemAtPosition(0,
+                        ViewActions.click()));
+    }
+}
+
+```
 
 **4. Resultados de pruebas**
 
@@ -292,6 +315,9 @@ public class CollectorDetailTest {
 <img width="1607" alt="Captura de pantalla 2023-11-18 a la(s) 8 33 29 p m" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/4ce52600-10f9-438f-b2d8-0dec47c72213">
 
 * **Resultados historia de usuario detalle artista**
+
+<img width="836" alt="Captura de pantalla 2023-11-19 a la(s) 2 47 11 p m" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/40b6e29d-aa2f-48b0-b0cd-a9960ec981c6">
+
 
 A continuación se describen los resultados obtenidos ejecutando en **Firebase** pruebas tipo Robo sobre el APK de la aplicación de vinilos.
 
