@@ -181,7 +181,7 @@ La distribución de esfuerzo entre los miembros del equipo a lo largo de las pri
 
 A continuación se describen los códigos que se ejecutaron usando Espresso para validar el listado de álbumes, coleccionistas y artistas.
 
-* Test historia de usuario consultar catálogo de álbumes
+* **Test historia de usuario consultar catálogo de álbumes**
 
 ```
 public class AlbumTest {
@@ -202,7 +202,7 @@ public class AlbumTest {
 }
 ```
 
-* Test historia de usuario consultar catálogo de coleccionistas
+* **Test historia de usuario consultar catálogo de coleccionistas**
 
 ```
 public class CollectorTest {
@@ -222,7 +222,7 @@ public class CollectorTest {
 }
 ```
 
-* Test historia de usuario consultar catálogo de artistas
+* **Test historia de usuario consultar catálogo de artistas**
 
 ```
 public class ArtistaTest {
@@ -243,7 +243,7 @@ public class ArtistaTest {
 
 ```
 
-* Test historia de usuario detalle de coleccionista
+* **Test historia de usuario detalle de coleccionista**
 
 ```
 public class CollectorDetailTest {
