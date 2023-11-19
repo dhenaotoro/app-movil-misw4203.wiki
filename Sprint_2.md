@@ -271,6 +271,7 @@ public class CollectorDetailTest {
 }
 ```
 
+* **Test historia de usuario detalle de artista**
 
 
 **4. Resultados de pruebas**
@@ -289,6 +290,8 @@ public class CollectorDetailTest {
 * **Resultados historia de usuario detalle coleccionista**
 
 <img width="1607" alt="Captura de pantalla 2023-11-18 a la(s) 8 33 29 p m" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/4ce52600-10f9-438f-b2d8-0dec47c72213">
+
+* **Resultados historia de usuario detalle artista**
 
 A continuación se describen los resultados obtenidos ejecutando en **Firebase** pruebas tipo Robo sobre el APK de la aplicación de vinilos.
 
