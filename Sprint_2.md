@@ -421,6 +421,14 @@ Es también importante destacar que el consumo de memoria se mantuvo por debajo 
 
 El hilo principal _movil_misw4203 y el RenderThread, que influyen en el consumo de CPU, la observación al respecto es que estos cumplen con sus funciones específicas sin generar un uso excesivo de recursos.
 
+* **Escenario 2: Perfilamiento de las cinco historias de usuario**
+
+**Paso 1.** Ejecutar el profiler desde Android Studio y analizar el consumo de la memoria RAM, CPU y Energía.
+
+**Paso 2.** Ir al menu de álbumes, luego artistas, dar click en varios artistas para mirar el detalle y por último ir al menú de coleccionistas y ver el detalle de varios de ellos. Realizar estas actividades por tres minutos para analizar el consumo de los recursos de la aplicación.
+
+* **Procedimientos y Resultados Escenario 2**
+
 ## Evidencia reunión Lunes 13 de Noviembre del 2023
 
 ### Participantes: 
