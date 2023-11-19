@@ -99,7 +99,7 @@ _**Nota:**_ En caso de no visualizarse el diagrama de clases, por favor ir al si
 
 **2.2. Duración de la iteración de pruebas:**  
 
-La iteración de pruebas del sprint 1 tiene una duración de dos semanas y los recursos con los cuales contamos son 4 ingenieros junior y en recursos computacionales 4 computadores de escritorio cuyas especificaciones se describen en la sección de recursos computacionales. En esta iteración cada uno de los ingenieros automatizadores dedicará 3 horas por 4 días a la semana ejecutando las pruebas E2E con la herramienta Espresso. 
+La iteración de pruebas del sprint 2 tiene una duración de dos semanas y los recursos con los cuales contamos son 4 ingenieros junior y en recursos computacionales 4 computadores de escritorio cuyas especificaciones se describen en la sección de recursos computacionales. En esta iteración cada uno de los ingenieros automatizadores dedicará 3 horas por 4 días a la semana ejecutando las pruebas E2E con la herramienta Espresso. 
 
 **2.3. Presupuesto de pruebas**
 
@@ -109,7 +109,7 @@ Para la ejecución de las pruebas, nuestro equipo está compuesto por cuatro ing
 
 Adicionalmente, dos de los integrantes del equipo cuentan con experiencia profesional en diferentes lenguajes de programación, incluyendo Kotlin, JavaScript, Java y Python, entre otros.  
 
-Para el sprint 1, cada miembro del equipo contribuirá con 8 horas de trabajo, lo que nos proporciona un total de 32 horas de esfuerzo dedicadas a la ejecución de las pruebas. 
+Para el sprint 2, cada miembro del equipo contribuirá con 8 horas de trabajo, lo que nos proporciona un total de 32 horas de esfuerzo dedicadas a la ejecución de las pruebas. 
 
 **2.3.2 Recursos Computacionales**
 
