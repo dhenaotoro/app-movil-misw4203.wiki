@@ -425,11 +425,19 @@ El hilo principal _movil_misw4203 y el RenderThread, que influyen en el consumo 
 
 **Paso 1.** Ejecutar el profiler desde Android Studio y analizar el consumo de la memoria RAM, CPU y Energía.
 
-**Paso 2.** Ir al menu de álbumes, luego artistas, dar click en varios artistas para mirar el detalle y por último ir al menú de coleccionistas y ver el detalle de varios de ellos. Realizar estas actividades por tres minutos para analizar el consumo de los recursos de la aplicación.
+**Paso 2.** Ir al menu de álbumes, luego artistas, dar click en varios artistas para mirar el detalle y por último ir al menú de coleccionistas y ver el detalle de varios de ellos. Realizar y repetir estas actividades por tres minutos para analizar el consumo de los recursos de la aplicación.
 
 * **Procedimientos y Resultados Escenario 2**
 
 1. Resultados obtenidos luego de ejecutar el profiler desde Android Studio
+
+En los puntos rojos que se describen en la parte superior de la gráfica se puede observar las diferentes actividades que se ejecutaron durante el perfilamiento, iniciando con la Main Activity, se muestra que en repetidas ocaciones cuando se cambiaba de actividad se paraba la actividad principal e iniciaba las siguientes actividades tales como **ArtistDetailActivity** y **CollectorDetailActivity**. Al igual que el escenario anterior se ve un incremento en los primeros 15 segundos de la memoria, CPU y energía lo cual es algo que se espera cuando se inicia la aplicación. 
+
+<img width="1341" alt="Captura de pantalla 2023-11-19 a la(s) 3 27 17 p m" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/7c1f3c1d-b029-4a92-b771-d9a26673214d">
+
+![Captura de pantalla 2023-11-19 a la(s) 3 32 36 p m](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/61d3e59a-e78d-401d-bda7-04ed77ed04d0)
+
+
 
 ## Evidencia reunión Lunes 13 de Noviembre del 2023
 
