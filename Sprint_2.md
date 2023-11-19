@@ -91,7 +91,9 @@ _**Nota:**_ En caso de no visualizarse el diagrama de clases, por favor ir al si
 
 **2.1. Objetivos**
 
-* Desarrollar pruebas automatizadas E2E con la herramienta Espresso en la aplicación móvil de vinilos con el propósito de encontrar posibles errores en la aplicación. 
+* Desarrollar pruebas automatizadas E2E con la herramienta Espresso en la aplicación móvil de vinilos con el propósito de encontrar posibles errores en la aplicación, tener un reporte del rendimiento y realizar capturas de pantalla. 
+
+* Desarrollar pruebas automatizadas tipo Robo con la herramienta Firebase en la aplicación móvil de vinilos con el propósito de encontrar posibles errores en la aplicación. 
 
 * Verificar el correcto funcionamiento de las historias de usuario establecidas para el sprint 2( Consultar listado de artistas, información detallada de un artista, información detallada de un coleccionista)
  
@@ -99,7 +101,7 @@ _**Nota:**_ En caso de no visualizarse el diagrama de clases, por favor ir al si
 
 **2.2. Duración de la iteración de pruebas:**  
 
-La iteración de pruebas del sprint 2 tiene una duración de dos semanas y los recursos con los cuales contamos son 4 ingenieros junior y en recursos computacionales 4 computadores de escritorio cuyas especificaciones se describen en la sección de recursos computacionales. En esta iteración cada uno de los ingenieros automatizadores dedicará 3 horas por 4 días a la semana ejecutando las pruebas E2E con la herramienta Espresso. 
+La iteración de pruebas del sprint 2 tiene una duración de dos semanas y los recursos con los cuales contamos son 4 ingenieros junior y en recursos computacionales 4 computadores de escritorio cuyas especificaciones se describen en la sección de recursos computacionales. En esta iteración cada uno de los ingenieros automatizadores dedicará 2 horas por 4 días a la semana ejecutando las pruebas E2E con la herramienta Espresso y una hora por día explorando la herramienta de Firebase. 
 
 **2.3. Presupuesto de pruebas**
 
@@ -134,7 +136,8 @@ A continuación, se describen las técnicas, niveles y tipos de pruebas propuest
 | Nivel | Tipo | Técnica | Objetivo |
 | ------ | ------ | -------------------- | -------------------- |
 | Integración | Pruebas funcionales de caja blanca | Manuales | Verificar el correcto funcionamiento de las historias de usuario establecidas para el sprint 2(Consultar listado de artistas, detalle de cada artista y detalle de los coleccionistas) 
-| Sistema | Pruebas funcionales de caja negra negativas| Automatizadas | Desarrollar pruebas automatizadas E2E con la herramienta Espresso en la aplicación móvil de vinilos con el propósito de encontrar posibles errores en la aplicación.  
+| Sistema | Pruebas funcionales de caja negra negativas| Automatizadas | Desarrollar pruebas automatizadas E2E con la herramienta Espresso en la aplicación móvil de vinilos con el propósito de encontrar posibles errores en la aplicación.
+| Sistema | Pruebas funcionales de caja negra negativas| Automatizadas | Desarrollar pruebas automatizadas tipo Robo con Firebase en la aplicación móvil de vinilos con el propósito de encontrar posibles errores en la aplicación.  
 
 **2.5 Distribución de Esfuerzo**
 
@@ -178,7 +181,7 @@ La distribución de esfuerzo entre los miembros del equipo a lo largo de las pri
 
 **3. Ejecución de pruebas**
 
-A continuación se describen los códigos que se ejecutaron usando Espresso para validar el listado de álbumes, coleccionistas y artistas.
+A continuación se describen los códigos que se ejecutaron usando Espresso para validar el listado de álbumes, coleccionistas y artistas, detalle de los artistas y detalle de los coleccionistas.
 
 * **Test historia de usuario consultar catálogo de álbumes**
 
@@ -286,6 +289,23 @@ public class CollectorDetailTest {
 
 <img width="1607" alt="Captura de pantalla 2023-11-18 a la(s) 8 33 29 p m" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/4ce52600-10f9-438f-b2d8-0dec47c72213">
 
+A continuación se describen los resultados obtenidos ejecutando en Firebase pruebas tipo Robo sobre el APK de la aplicación de vinilos.
+
+Los parámetros de entrada que utilizamos para ejecutar las pruebas en Firebase fueron las siguientes:
+
+| Dispositivo | Tiempo | Tipo de prueba | Herramienta Utilizada |
+| ------ | ------ | -------------------- | -------------------- |
+| Pixel 5 | 5 minutos | Robo | Firebase |
+
+* **Gráfico de rastreo**
+
+<img width="655" alt="Captura de pantalla 2023-11-19 a la(s) 7 50 20 a m" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/5be293a1-9942-4bc2-bbfc-3851ee0ee3c4">
+
+![web-build_20231119_b393_redfin-30-en_US-portrait_artifacts_output_sitemap](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/9cf70195-b9b7-4ca5-a8f0-7984f847940a)
+
+* **Video de Pruebas**
+
+El video con los registros realizados por Firebase se pueden observar [**__Aquí__**](https://uniandes-my.sharepoint.com/:v:/r/personal/id_sanchez2_uniandes_edu_co/Documents/Ingenier%C3%ADa%20de%20Software%20Aplicaciones%20M%C3%B3viles/Semana%206/[web-build_20231119_b393_redfin-30-en_US-portrait_video.mp4](https://uniandes-my.sharepoint.com/:v:/r/personal/id_sanchez2_uniandes_edu_co/Documents/Ingenier%C3%ADa%20de%20Software%20Aplicaciones%20M%C3%B3viles/Semana%206/web-build_20231119_b393_redfin-30-en_US-portrait_video.mp4?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=PKMXlg)?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=PKMXlg)
 
 ## Reporte Perfilamiento Aplicación Vinilos
 
