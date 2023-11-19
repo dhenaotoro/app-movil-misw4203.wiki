@@ -181,7 +181,7 @@ La distribución de esfuerzo entre los miembros del equipo a lo largo de las pri
 
 A continuación se describen los códigos que se ejecutaron usando Espresso para validar el listado de álbumes, coleccionistas y artistas.
 
-* Test álbumes
+* Test historia de usuario consultar catálogo de álbumes
 
 ```
 public class AlbumTest {
@@ -202,7 +202,7 @@ public class AlbumTest {
 }
 ```
 
-* Test coleccionistas
+* Test historia de usuario consultar catálogo de coleccionistas
 
 ```
 public class CollectorTest {
@@ -222,7 +222,7 @@ public class CollectorTest {
 }
 ```
 
-* Test artistas
+* Test historia de usuario consultar catálogo de artistas
 
 ```
 public class ArtistaTest {
@@ -242,18 +242,51 @@ public class ArtistaTest {
 }
 
 ```
+
+* Test historia de usuario detalle de coleccionista
+
+```
+public class CollectorDetailTest {
+    @Rule
+    public ActivityScenarioRule<MainActivity> activityRule = new ActivityScenarioRule<>(MainActivity.class);
+
+    @Test
+    public void testCollectorDetail() {
+        // Abre el icono de navegación de la izquierda
+        onView(withId(R.id.drawer_layout)).perform(DrawerActions.open());
+
+        // Encontrar y hacer clikc en el elemento que corresponde a los coleccionistas ID nav_slideshow.
+        ViewInteraction navSlideshowItem = onView(withId(R.id.nav_slideshow))
+                .check(ViewAssertions.matches(isDisplayed()))
+                .perform(click());
+
+        // Haga click en la primera imagen del RecyclerView de Coleccionistas
+        onView(withId(R.id.collectionRecyclerView))
+                .perform(RecyclerViewActions.actionOnItemAtPosition(0,
+                        ViewActions.click()));
+    }
+}
+```
+
+
+
 **4. Resultados de pruebas**
 
-* Resultados álbumes
+* Resultados historia de usuario consultar catálogo de álbumes
 ![Captura de pantalla 2023-11-05 a la(s) 5 11 17 p m](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/0092db52-cb27-4230-9963-acdcf109b8c2)
 
 
-* Resultados coleccionistas
+* Resultados historia de usuario consultar catálogo de coleccionistas
 ![Captura de pantalla 2023-11-05 a la(s) 5 09 57 p m](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/850aa457-a69d-4ec6-9ee4-ba8811ad1106)
 
-* Resultados artistas
+* Resultados historia de usuario consultar catálogo de artistas
 
 <img width="1623" alt="Captura de pantalla 2023-11-12 a la(s) 8 23 26 a m" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/7184af2e-ccca-450d-bb33-7f23e0c97348">
+
+* Resultados historia de usuario detalle coleccionista
+
+<img width="1607" alt="Captura de pantalla 2023-11-18 a la(s) 8 33 29 p m" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/4ce52600-10f9-438f-b2d8-0dec47c72213">
+
 
 ## Reporte Perfilamiento Aplicación Vinilos
 
