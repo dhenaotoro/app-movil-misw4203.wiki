@@ -272,18 +272,18 @@ public class CollectorDetailTest {
 
 **4. Resultados de pruebas**
 
-* Resultados historia de usuario consultar catálogo de álbumes
+* **Resultados historia de usuario consultar catálogo de álbumes**
 ![Captura de pantalla 2023-11-05 a la(s) 5 11 17 p m](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/0092db52-cb27-4230-9963-acdcf109b8c2)
 
 
-* Resultados historia de usuario consultar catálogo de coleccionistas
+* **Resultados historia de usuario consultar catálogo de coleccionistas**
 ![Captura de pantalla 2023-11-05 a la(s) 5 09 57 p m](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/850aa457-a69d-4ec6-9ee4-ba8811ad1106)
 
-* Resultados historia de usuario consultar catálogo de artistas
+* **Resultados historia de usuario consultar catálogo de artistas**
 
 <img width="1623" alt="Captura de pantalla 2023-11-12 a la(s) 8 23 26 a m" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/7184af2e-ccca-450d-bb33-7f23e0c97348">
 
-* Resultados historia de usuario detalle coleccionista
+* **Resultados historia de usuario detalle coleccionista**
 
 <img width="1607" alt="Captura de pantalla 2023-11-18 a la(s) 8 33 29 p m" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/4ce52600-10f9-438f-b2d8-0dec47c72213">
 
