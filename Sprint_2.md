@@ -447,10 +447,11 @@ El consumo de memoria comparada con el escenario 1 se puede visualizar que en es
 
 ![Captura de pantalla 2023-11-19 a la(s) 3 50 27 p m](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/28c6c0f9-b963-451a-9c01-27ae6d818d68)
 
+En la siguiente imagen se describen los resultados obtenidos relacionados con el número de objetos creados y el tamaño que ocupan en memoria. Se puede observar que los objetos collector y collector fragment tienen un tamaño más alto comparado al escenario 1, pasando de una locación en el objeto Collector de 363 a 368, y ene l collector fragment de 376 a 392.
 
+<img width="1358" alt="Captura de pantalla 2023-11-19 a la(s) 3 59 01 p m" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/0841714b-2236-4769-aaeb-eac2dfd7dbe6">
 
-
-
+Para concluir el escenario 2, tuvo un ligero aumento en los recursos, especialmente en la memoria pero manteniendo límites manejables y previsibles y un comportamiento muy similar como era de esperarse al escenario 1 al consumo de los hilos y objetos utilizados. 
 
 
 ## Evidencia reunión Lunes 13 de Noviembre del 2023
