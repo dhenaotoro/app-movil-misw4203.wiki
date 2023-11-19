@@ -453,6 +453,7 @@ En la siguiente imagen se describen los resultados obtenidos relacionados con el
 
 Para concluir el escenario 2, tuvo un ligero aumento en los recursos, especialmente en la memoria pero manteniendo límites manejables y previsibles y un comportamiento muy similar como era de esperarse al escenario 1 al consumo de los hilos y objetos utilizados. 
 
+## Microoptimizaciones
 
 ## Evidencia reunión Lunes 13 de Noviembre del 2023
 
