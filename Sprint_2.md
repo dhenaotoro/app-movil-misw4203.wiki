@@ -435,7 +435,13 @@ En los puntos rojos que se describen en la parte superior de la gráfica se pued
 
 <img width="1341" alt="Captura de pantalla 2023-11-19 a la(s) 3 27 17 p m" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/7c1f3c1d-b029-4a92-b771-d9a26673214d">
 
-![Captura de pantalla 2023-11-19 a la(s) 3 32 36 p m](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/61d3e59a-e78d-401d-bda7-04ed77ed04d0)
+En cuanto al consumo de hilos, se puede observar en las siguientes tres imágenes que al igual que en el escenario 1 y como era de esperarse los más involucrados son el hilo principal **_movil_misw4203** y el **RenderThread**, sin embargo en varios pasajes del perfilamiento cuando se cambia de una actividad a otra bastante rápido se ven estos dos hilos trabajando casi de forma concurrente en un período de tiempo bastante corto. Igualmente se ven en poca medida unos threads denominados **Binder** que de acuerdo a la comunicación encontrada permiten la comunicación entre diferentes componentes de la aplicación. También es importante resaltar que al igual que las pruebas ejecutadas en el escenario 1, en ningún momento la CPU se subió más allá del 50%.
+
+![Captura de pantalla 2023-11-19 a la(s) 3 34 31 p m](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/9d3c580d-b910-4a10-8c25-be42f69f1d42)
+
+![Captura de pantalla 2023-11-19 a la(s) 3 35 05 p m](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/1d7bb2f3-245f-4f5d-b161-c2d8e87b723a)
+
+![Captura de pantalla 2023-11-19 a la(s) 3 36 16 p m](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/3fe5ba5f-b283-4a33-bdc1-a0a45ef8b685)
 
 
 
