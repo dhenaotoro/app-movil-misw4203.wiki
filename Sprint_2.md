@@ -463,6 +463,40 @@ Luego de analizar las recomendaciones de rendimiento de Lint, se borraron varios
 
 <img width="871" alt="Captura de pantalla 2023-11-19 a la(s) 6 47 48 p m" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/09ed8bbc-af8b-4672-8f4f-f272102fe44a">
 
+## Implementación de la librería de Coroutines de Kotlin
+Se usó esta librería para independizar la consulta de información en forma de lista del hilo principal tanto de los coleccionistas, álbumes y artistas. De esta forma, el hilo principal se encargará de la renderización de la parte visual de la aplicación y la gestión de la aplicación en Android. En su defecto, consultas donde pueden tener resultados de miles o millones como lo son las operaciones GET de álbumes, artistas y coleccionistas requieren del uso de Hilos independientes que gestionen esa responsabilidad de manera independiente y asíncrona.
+
+### Evidencia para coleccionistas:
+
+- Código del archivo `CollectorServiceAdapter.kt` (Ver el contenido de la función `getCollectors()` el cual corresponde a una función de tipo suspendido y usa una coroutine a partir de la utilidad suspendCoroutine)
+<img width="1440" alt="CollectorServiceAdapter" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/f315e50b-5917-44f6-a3eb-e48205abcf35">
+
+- Código del archivo `CollectorRepository.kt` (Ver el contenido de la función `refreshCollectors()` el cual corresponde a una función de tipo suspendido)
+<img width="1440" alt="CollectorRepository" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/cdc8bfa3-2d56-4866-b8a3-f5eac0e7ae17">
+
+- Código del archivo `CollectorViewModel.kt` (Ver las líneas 39 a 51 o el contenido de la función `refreshCollectorsFromNetwork()`, donde se implementa un contexto con Hilos que usan Dispatchers de tipo IO para cargar la lista de coleccionistas)
+<img width="1440" alt="CollectorViewModel" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/71db71c6-8caf-4996-9dd6-a0901d343b0b">
+
+### Evidencia para artistas:
+- Código del archivo `ArtistServiceAdapter.kt` (Ver el contenido de la función `getArtists()` el cual corresponde a una función de tipo suspendido y usa una coroutine a partir de la utilidad suspendCoroutine)
+<img width="1440" alt="ArtistServiceAdapter" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/75f0a09e-0401-4fe9-bf68-f178276d2861">
+
+- Código del archivo `ArtistRepository.kt` (Ver el contenido de la función `refreshArtists()` el cual corresponde a una función de tipo suspendido)
+<img width="1440" alt="ArtistRepository" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/801ca3e9-ff69-468d-8b40-3fe14928fd3a">
+
+- Código del archivo `ArtistViewModel.kt` (Ver el contenido de la función `refreshArtistsFromNetwork()`, donde se implementa un contexto con Hilos que usan Dispatchers de tipo IO para cargar la lista de artistas)
+<img width="1440" alt="ArtistViewModel" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/ba40321a-a790-45e3-9623-0b86d6b33013">
+
+### Evidencia para albumes:
+- Código del archivo `AlbumServiceAdapter.kt` (Ver el contenido de la función `getAlbums()` el cual corresponde a una función de tipo suspendido y usa una coroutine a partir de la utilidad suspendCoroutine)
+<img width="1440" alt="AlbumServiceAdapter" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/3d110ed4-8ee7-45ca-8963-5a1ce3d6fb82">
+
+- Código del archivo `AlbumRepository.kt` (Ver el contenido de la función `refreshAlbums()` el cual corresponde a una función de tipo suspendido)
+<img width="1440" alt="AlbumRepository" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/3995649f-4095-43f7-a261-00e2e549a367">
+
+- Código del archivo `AlbumViewModel.kt` (Ver contenido de la función `refreshAlbumsFromNetwork()`, donde se implementa un contexto con Hilos que usan Dispatchers de tipo IO para cargar la lista de álbumes)
+<img width="1440" alt="AlbumViewModel" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/1c9717a1-511f-402b-9593-c92015b38194">
+
 ## Evidencia reunión Lunes 13 de Noviembre del 2023
 
 ### Participantes: 
