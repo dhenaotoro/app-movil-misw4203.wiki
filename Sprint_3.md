@@ -29,7 +29,7 @@ A continuación, se describe el cálculo y gráfica de velocidad respecto a las 
 
 **Reflexión de la estimación de la iteración 2**
 
-_**COMPLETAR**_
+Se mejoro bastante la interfaz gráfica y se ajusto acorde a los mockups que se realizaron en la etapa de Inception, falta mejorar un poco la interfaz gráfica del detalle de los artistas, coleccionistas y álbumes pero en general las historias de usuario que se habían definido desarrollar para la iteración dos fueron cumplidas sin ningún desvío considerable en el cronograma de ejecución.
 
 ## Diseño arquitectónico del sistema
 
