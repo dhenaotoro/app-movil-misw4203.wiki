@@ -22,6 +22,11 @@ A continuación, se describe el cálculo y gráfica de velocidad respecto a las 
 
 ![Captura de pantalla 2023-11-17 a la(s) 6 36 56 p m](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/2d2f8087-fa7c-4a36-a5b2-5284ee360759)
 
+**Estimación de PHUs para las historias de usuario**
+
+![Captura de pantalla 2023-11-24 a la(s) 2 51 53 p m](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/1d74398b-ece4-4485-a075-b35abc995bc5)
+
+
 **Gráfica de velocidad iteración 2**
 
 ![Captura de pantalla 2023-11-24 a la(s) 2 47 14 p m](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/8fd6cbea-ee03-4d9f-a187-fa32c6b22bac)
