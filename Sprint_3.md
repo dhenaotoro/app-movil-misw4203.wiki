@@ -418,7 +418,12 @@ Se usó esta librería para independizar la consulta de información en forma de
 - Código del archivo `AlbumViewModel.kt` (Ver contenido de la función `refreshAlbumsFromNetwork()`, donde se implementa un contexto con Hilos que usan Dispatchers de tipo IO para cargar la lista de álbumes)
 <img width="1440" alt="AlbumViewModel" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/1c9717a1-511f-402b-9593-c92015b38194">
 
+_**COMPLETAR NUEVAS EVIDENCIAS DE COROUTINES**_
 
+
+## Reporte de Accesibilidad
+
+_**COMPLETAR**_
 
 ## Evidencia reunión Lunes 20 de Noviembre del 2023
 
