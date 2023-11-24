@@ -18,6 +18,7 @@ El link de la retrospectiva se puede encontrar [**__aquí__**](https://miro.com/
 - Iván Sánchez. 
 - Sebastian Pineda. 
 - Daniel Henao. 
+![image](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/90f6858e-8b7e-4f9e-98c9-49a46333b79c)
 
 
 ### Resumen de bitácora:
