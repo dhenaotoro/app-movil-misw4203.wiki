@@ -20,11 +20,12 @@ A continuación, se describe el cálculo y gráfica de velocidad respecto a las 
 
 **Cálculo de velocidad**
 
-_**COMPLETAR**_
+![Captura de pantalla 2023-11-17 a la(s) 6 36 56 p m](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/2d2f8087-fa7c-4a36-a5b2-5284ee360759)
 
 **Gráfica de velocidad iteración 2**
 
-_**COMPLETAR**_
+![Captura de pantalla 2023-11-24 a la(s) 2 47 14 p m](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/8fd6cbea-ee03-4d9f-a187-fa32c6b22bac)
+
 
 **Reflexión de la estimación de la iteración 2**
 
