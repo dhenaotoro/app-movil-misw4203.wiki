@@ -427,6 +427,7 @@ Se usó esta librería para independizar la consulta de información en forma de
 
 _**COMPLETAR NUEVAS EVIDENCIAS DE COROUTINES**_
 
+# [APK Semana 7](https://github.com/dhenaotoro/app-movil-misw4203/releases/tag/v1.0.3)
 
 ## Reporte de Accesibilidad
 
