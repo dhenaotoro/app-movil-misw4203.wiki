@@ -312,8 +312,29 @@ public class ArtistaDetailTest {
 
 * **Test historia de usuario detalle de álbum**
 
+```
+public class AlbumDetailTest {
+    @Rule
+    public ActivityScenarioRule<MainActivity> activityRule = new ActivityScenarioRule<>(MainActivity.class);
 
-_**COMPLETAR**_
+    @Test
+    public void testAlbumDetail() {
+        // Abre el icono de navegación de la izquierda
+        onView(withId(R.id.drawer_layout)).perform(DrawerActions.open());
+
+        // Encontrar y hacer clikc en el elemento que corresponde a los albumes ID nav_home.
+        ViewInteraction navSlideshowItem = onView(ViewMatchers.withId(R.id.nav_home))
+                .check(ViewAssertions.matches(ViewMatchers.isDisplayed()))
+                .perform(ViewActions.click());
+
+        // Haga click en la primera imagen del RecyclerView de Albumes
+        onView(withId(R.id.albumRecyclerView))
+                .perform(RecyclerViewActions.actionOnItemAtPosition(0,
+                        ViewActions.click()));
+    }
+}
+```
+
 
 * **Test historia de usuario asociar tracks con un álbum**
 
@@ -348,7 +369,8 @@ _**COMPLETAR**_
 
 * **Resultados historia de usuario consultar información detallada de un álbum**
 
-_**COMPLETAR**_
+
+![Captura de pantalla 2023-11-29 a la(s) 10 30 46 a m](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/06ee7d0d-02b4-4b65-850d-1327ebbebbf9)
 
 * **Resultados historia de usuario asociar tracks con un álbum**
 
