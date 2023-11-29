@@ -602,6 +602,13 @@ for _ in range(100):
 
 ```
 
+<img width="1116" alt="Captura de pantalla 2023-11-29 a la(s) 4 59 00 p m" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/270f48ed-6fd0-4914-af5d-12aa5f95a6e7">
+
+2. Resultados obtenidos luego de ejecutar el profiler desde Android Studio
+
+
+
+
 * **Escenario 2: POR DEFINIR**
 
 ## Micro-optimizaciones
