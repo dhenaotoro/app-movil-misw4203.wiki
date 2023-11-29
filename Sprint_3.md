@@ -549,7 +549,58 @@ Para realizar el perfilamiento de la aplicación se definieron los siguientes es
 
 * **Escenario 1: Listado de Albumes**
 
-**Paso 1.**
+**Paso 1.** Correr un script en Python el cual va a enviar 100 Post Requests al backend con el objetivo de tener un mayor cantidad de registros y evaluar como se comporta la aplicación cuando tiene que leer del backend un gran volumen de información. El script se adecuo para tener la misma imagen de cover predefinida, igualmente respetando los parámetros del backend para que los géneros y el recordLabel sean los permitidos por el backend.
+
+**Paso 2.** Ejecutar el profiler desde Android Studio y analizar el consumo de la memoria RAM, CPU y Energía.
+
+**Paso 3.** Ir al menu de álbumes, y por **tres minutos** empezar a realizar scroll para visualizar todos los registros que la aplicación solicite en el backend.
+
+* Procedimientos y Resultados Escenario 1
+
+1. Se ejecutó el siguiente script en python para tener un mayor volumen de datos random de álbumes
+
+```
+import requests
+import json
+import random
+from datetime import datetime, timedelta
+
+# Base URL
+url = "https://web-ivandsanchezc.cloud.okteto.net/albums"
+
+# Common cover URL
+cover_url = "https://i.pinimg.com/564x/aa/5f/ed/aa5fed7fac61cc8f41d1e79db917a7cd.jpg"
+
+# List of genres
+genres = ["Classical", "Salsa", "Rock", "Folk"]
+
+recordLabel = ["Sony Music", "EMI", "Discos Fuentes", "Elektra", "Fania Records"]
+
+# Function to generate a random release date within a given range
+def random_date(start_date, end_date):
+    return start_date + timedelta(
+        seconds=random.randint(0, int((end_date - start_date).total_seconds()))
+    )
+
+# Create 100 random records
+for _ in range(100):
+    album_name = f"Album_{random.randint(1, 1000)}"
+    album_data = {
+        "name": album_name,
+        "cover": cover_url,
+        "releaseDate": random_date(datetime(1970, 1, 1), datetime(2023, 1, 1)).isoformat(),
+        "description": f"Description for {album_name}",
+        "genre": random.choice(genres),
+        "recordLabel": random.choice(recordLabel)
+    }
+
+    # Make a POST request
+    response = requests.post(url, json=album_data)
+
+    # Print the response
+    print(response.status_code, response.text)
+
+```
 
 * **Escenario 2: POR DEFINIR**
 
