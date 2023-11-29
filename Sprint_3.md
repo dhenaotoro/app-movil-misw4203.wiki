@@ -547,7 +547,9 @@ _**COMPLETAR**_
 
 Para realizar el perfilamiento de la aplicación se definieron los siguientes escenarios de exploración.
 
-* **Escenario 1: PRUEBA COMPLETA DE LAS 8 HISTORIAS DE USUARIO**
+* **Escenario 1: Listado de Albumes**
+
+**Paso 1.**
 
 * **Escenario 2: POR DEFINIR**
 
