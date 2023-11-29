@@ -343,8 +343,149 @@ _**COMPLETAR**_
 
 * **Test historia de usuario crear un álbum**
 
+```
+@LargeTest
+@RunWith(AndroidJUnit4.class)
+public class CrearAlbumTest {
 
-_**COMPLETAR**_
+    @Rule
+    public ActivityScenarioRule<MainActivity> mActivityScenarioRule =
+            new ActivityScenarioRule<>(MainActivity.class);
+
+    @Test
+    public void crearAlbumTest() {
+        ViewInteraction actionMenuItemView = onView(
+                allOf(withId(R.id.action_new_entity), withContentDescription("Crear Album"),
+                        childAtPosition(
+                                childAtPosition(
+                                        withId(R.id.toolbar),
+                                        2),
+                                0),
+                        isDisplayed()));
+        actionMenuItemView.perform(click());
+
+        ViewInteraction textInputEditText = onView(
+                allOf(withId(R.id.group_name_edit_text),
+                        childAtPosition(
+                                childAtPosition(
+                                        withId(R.id.name),
+                                        0),
+                                0)));
+        textInputEditText.perform(scrollTo(), replaceText("Ivan"), closeSoftKeyboard());
+
+        ViewInteraction textInputEditText2 = onView(
+                allOf(withId(R.id.group_cover_edit_text),
+                        childAtPosition(
+                                childAtPosition(
+                                        withId(R.id.cover),
+                                        0),
+                                0)));
+        textInputEditText2.perform(scrollTo(), replaceText("testcaratula"), closeSoftKeyboard());
+
+        ViewInteraction textInputEditText3 = onView(
+                allOf(withId(R.id.group_date_edit_text),
+                        childAtPosition(
+                                childAtPosition(
+                                        withId(R.id.date),
+                                        0),
+                                0)));
+        textInputEditText3.perform(scrollTo(), click());
+
+        ViewInteraction textInputEditText4 = onView(
+                allOf(withId(R.id.group_date_edit_text),
+                        childAtPosition(
+                                childAtPosition(
+                                        withId(R.id.date),
+                                        0),
+                                0)));
+        textInputEditText4.perform(scrollTo(), click());
+
+        ViewInteraction textInputEditText5 = onView(
+                allOf(withId(R.id.group_date_edit_text),
+                        childAtPosition(
+                                childAtPosition(
+                                        withId(R.id.date),
+                                        0),
+                                0)));
+        textInputEditText5.perform(scrollTo(), replaceText("29/11/2023"), closeSoftKeyboard());
+
+        ViewInteraction appCompatSpinner = onView(
+                allOf(withId(R.id.genre),
+                        childAtPosition(
+                                allOf(withId(R.id.fragment_new_album),
+                                        childAtPosition(
+                                                withClassName(is("android.widget.ScrollView")),
+                                                0)),
+                                4)));
+        appCompatSpinner.perform(scrollTo(), click());
+
+        DataInteraction appCompatCheckedTextView = onData(anything())
+                .inAdapterView(childAtPosition(
+                        withClassName(is("android.widget.PopupWindow$PopupBackgroundView")),
+                        0))
+                .atPosition(1);
+        appCompatCheckedTextView.perform(click());
+
+        ViewInteraction textInputEditText6 = onView(
+                allOf(withId(R.id.group_description_edit_text),
+                        childAtPosition(
+                                childAtPosition(
+                                        withId(R.id.description),
+                                        0),
+                                0)));
+        textInputEditText6.perform(scrollTo(), click());
+
+        ViewInteraction textInputEditText7 = onView(
+                allOf(withId(R.id.group_description_edit_text),
+                        childAtPosition(
+                                childAtPosition(
+                                        withId(R.id.description),
+                                        0),
+                                0)));
+        textInputEditText7.perform(scrollTo(), replaceText("Test descripcion album"), closeSoftKeyboard());
+
+        ViewInteraction appCompatButton = onView(
+                allOf(withId(R.id.create_button), withText("Crear"),
+                        childAtPosition(
+                                allOf(withId(R.id.fragment_new_album),
+                                        childAtPosition(
+                                                withClassName(is("android.widget.ScrollView")),
+                                                0)),
+                                7)));
+        appCompatButton.perform(scrollTo(), click());
+
+        ViewInteraction appCompatButton2 = onView(
+                allOf(withId(R.id.create_button), withText("Crear"),
+                        childAtPosition(
+                                allOf(withId(R.id.fragment_new_album),
+                                        childAtPosition(
+                                                withClassName(is("android.widget.ScrollView")),
+                                                0)),
+                                7)));
+        appCompatButton2.perform(scrollTo(), click());
+    }
+
+    private static Matcher<View> childAtPosition(
+            final Matcher<View> parentMatcher, final int position) {
+
+        return new TypeSafeMatcher<View>() {
+            @Override
+            public void describeTo(Description description) {
+                description.appendText("Child at position " + position + " in parent ");
+                parentMatcher.describeTo(description);
+            }
+
+            @Override
+            public boolean matchesSafely(View view) {
+                ViewParent parent = view.getParent();
+                return parent instanceof ViewGroup && parentMatcher.matches(parent)
+                        && view.equals(((ViewGroup) parent).getChildAt(position));
+            }
+        };
+    }
+}
+```
+
 
 **4. Resultados de pruebas**
 
@@ -378,7 +519,8 @@ _**COMPLETAR**_
 
 * **Resultados historia de usuario crear un álbum**
 
-_**COMPLETAR**_
+<img width="1556" alt="Captura de pantalla 2023-11-29 a la(s) 10 41 49 a m" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/6644e917-782b-412d-a9ee-cb6fdc5bdb3a">
+
 
 A continuación se describen los resultados obtenidos ejecutando en **Firebase** pruebas tipo Robo sobre el APK de la aplicación de vinilos.
 
