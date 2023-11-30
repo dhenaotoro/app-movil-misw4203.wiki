@@ -545,7 +545,7 @@ _**COMPLETAR**_
 
 ## Reporte Perfilamiento Aplicación Vinilos
 
-Para realizar el perfilamiento de la aplicación se definieron los siguientes escenarios de exploración.
+Para realizar el perfilamiento de la aplicación se definió el siguiente escenario de exploración.
 
 * **Escenario 1: Listado y detalle de álbumes**
 
@@ -623,9 +623,13 @@ El consumo de memoria descrita en el primer minuto describe dos aumentos importa
 
 Organizamos de mayor a menor los objetos que ocupan la mayor cantidad de memoria y se describen en la siguiente imagen.
 
+<img width="1323" alt="Captura de pantalla 2023-11-29 a la(s) 8 16 50 p m" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/44d800aa-bbf5-4aa6-bc60-798fc7d4ab04">
 
-![Captura de pantalla 2023-11-29 a la(s) 8 14 18 p m](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/95f5f5a6-ff5f-425b-b1e3-2e5a4f0bd7ec)
+En el consumo de red el aspecto más importante y que se observa claramente en la siguiente gráfica es un pico en el que la aplicación de vinilos recibió 16KB/s y envío 2.3KB/s, esto seguramente en el instante que se abrió la pantalla principal de álbumes y se tuvo que consultar al backend los 100 registros almacenados. 
+ 
+<img width="1641" alt="Captura de pantalla 2023-11-29 a la(s) 8 18 32 p m" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/e0a51ebe-8afd-4f14-981a-1d50ab896089">
 
+Para concluir el escenario 1 listado y detalle de álbumes y comparándolo con los resultados anteriores de listado y detalle de coleccionistas, se observa que el hecho que en este escenario el backend devuelva una URL y toque generar la imagen con la librería de Picasso genera un impacto significativo en el consumo de los recursos de CPU y memoria. Los hilos principales de _movil_misw4203 y RenderThread influyen en el consumo de CPU, sin embargo los thread de Picasso vistos en este escenario generan un gran impacto en este recurso. 
 
 ## Micro-optimizaciones
 
