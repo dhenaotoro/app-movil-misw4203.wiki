@@ -549,7 +549,7 @@ Para realizar el perfilamiento de la aplicación se definieron los siguientes es
 
 * **Escenario 1: Listado y detalle de Albumes**
 
-**Paso 1.** Correr un script en Python el cual va a enviar 100 Post Requests al backend con el objetivo de tener un mayor cantidad de registros y evaluar como se comporta la aplicación cuando tiene que leer del backend un gran volumen de información. El script se adecuo para tener la misma imagen de cover predefinida, igualmente respetando los parámetros del backend para que los géneros y el recordLabel sean los permitidos por el backend.
+**Paso 1.** Correr un script en Python el cual va a enviar 100 Post Requests al backend con el objetivo de tener un mayor cantidad de registros y evaluar como se comporta la aplicación cuando tiene que leer del backend un gran volumen de información. El script define una imagen por defecto para el cover y se siguen los parámetros establecidos en el backend para que los géneros y el recordLabel sean los permitidos.
 
 **Paso 2.** Ejecutar el profiler desde Android Studio y analizar el consumo de la memoria RAM, CPU y Energía.
 
@@ -606,13 +606,17 @@ for _ in range(100):
 
 2. Resultados obtenidos luego de ejecutar el profiler desde Android Studio
 
-A continuación se describe la imagen general del comportamiento de los recursos de CPU, memoria y energía durante el perfilamiento que se hizo en los tres minutos y treinta segundos. En la parte superior de la imagen en los círculos rozados se describen las actividades que se ejecutaron, como era de esperarse basados en el escenario de pruebas solo se ejecuto la **MainActivity**  y **AlbumDetailActivity**. Al igual que el perfilamiento que se realizó en el sprint 2 se nota un consumo elevado al principio en el recurso de la memoria, sin embargo como se describe más adelante en este perfilamiento el consumo de memoria **estuvo arriba de 128MB**, lo cual es el doble de memoria que se obtuvo en el escenario de listado de coleccionistas.  
+A continuación se describe la imagen general del comportamiento de los recursos de CPU, memoria y energía durante el perfilamiento que se hizo en los tres minutos y treinta segundos. En la parte superior de la imagen en los círculos rozados se describen las actividades que se ejecutaron, como era de esperarse basados en el escenario de pruebas definido solo se ejecutó **MainActivity**  y **AlbumDetailActivity**. Al igual que el perfilamiento que se realizó en el sprint 2 se nota un consumo elevado al principio en el recurso de la memoria, sin embargo algo para destacar y que se describe más adelante, es que en este perfilamiento el consumo de memoria **estuvo arriba de 128MB**, lo cual es el doble de memoria que se obtuvo en el escenario de listado de coleccionistas.  
 
 <img width="1342" alt="Captura de pantalla 2023-11-29 a la(s) 6 56 22 p m" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/819d8be6-7dcf-4589-a054-54931e4292ab">
 
+Otro aspecto importante para destacar comparándolo con el perfilamiento que se realizó en el sprint 2, es que ahora se ve una mayor cantidad de hilos utilizados y con mayor volumen como se describen en las siguientes imágenes, la diferencia se puede haber dado porque en el momento de hacer el perfilamiento del sprint 2 no se habían implementado las micro-optimizaciones y las optimizaciones de las corutinas. Al igual que la semana pasada los hilos principales son el principal **_movil_misw4203** y el **RenderThread** que tiene como responsabilidad construir la interfaz gráfica. En esta gráfica hay nuevos threads que no se vieron en el perfilamiento anterior como es el caso de los threads **Picasso-Dispatch** y **Picasso-Stats** debido a que en este escenario si es necesario utilizar de esta librería para el despliegue de las imágenes de los cover, en el escenario anterior para el listado de coleccionistas como el backend no tiene una url con la imagen no era necesario el uso de Picasso y por eso es que no se vio el uso de ese Thread en el perfilamiento anterior. Por último algo importante para destacar es que la CPU tuvo un gran consumo y estuvo en un rango de 95% y 100% la gran cantidad de tiempo que se realizó el perfilamiento, lo que indica que esta historia de usuario con el volumen que inyectamos al principio del escenario (100 registros) genera un gran impacto en el consumo de la CPU.
 
 
-* **Escenario 2: POR DEFINIR**
+![Captura de pantalla 2023-11-29 a la(s) 7 10 23 p m](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/3e565f10-5d61-4c2f-b210-bfe910b3478b)
+
+![Captura de pantalla 2023-11-29 a la(s) 7 10 37 p m](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/3e50370a-9748-40cc-a389-52bbe4a2bb1b)
+
 
 ## Micro-optimizaciones
 
