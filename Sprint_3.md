@@ -547,13 +547,13 @@ _**COMPLETAR**_
 
 Para realizar el perfilamiento de la aplicación se definieron los siguientes escenarios de exploración.
 
-* **Escenario 1: Listado de Albumes**
+* **Escenario 1: Listado y detalle de Albumes**
 
 **Paso 1.** Correr un script en Python el cual va a enviar 100 Post Requests al backend con el objetivo de tener un mayor cantidad de registros y evaluar como se comporta la aplicación cuando tiene que leer del backend un gran volumen de información. El script se adecuo para tener la misma imagen de cover predefinida, igualmente respetando los parámetros del backend para que los géneros y el recordLabel sean los permitidos por el backend.
 
 **Paso 2.** Ejecutar el profiler desde Android Studio y analizar el consumo de la memoria RAM, CPU y Energía.
 
-**Paso 3.** Ir al menu de álbumes, y por **tres minutos** empezar a realizar scroll para visualizar todos los registros que la aplicación solicite en el backend.
+**Paso 3.** Ir al menu de álbumes, y por **tres minutos y treinta segundos** empezar a realizar scroll para visualizar todos los registros que la aplicación solicite en el backend e igualmente hacer click en varios de los álbumes para ver el detalle. 
 
 * Procedimientos y Resultados Escenario 1
 
@@ -606,6 +606,9 @@ for _ in range(100):
 
 2. Resultados obtenidos luego de ejecutar el profiler desde Android Studio
 
+A continuación se describe la imagen general del comportamiento de los recursos de CPU, memoria y energía durante el perfilamiento que se hizo en los tres minutos y treinta segundos. En la parte superior de la imagen en los círculos rozados se describen las actividades que se ejecutaron, como era de esperarse basados en el escenario de pruebas solo se ejecuto la **MainActivity**  y **AlbumDetailActivity**. Al igual que el perfilamiento que se realizó en el sprint 2 se nota un consumo elevado al principio en el recurso de la memoria, sin embargo como se describe más adelante en este perfilamiento el consumo de memoria **estuvo arriba de 128MB**, lo cual es el doble de memoria que se obtuvo en el escenario de listado de coleccionistas.  
+
+<img width="1342" alt="Captura de pantalla 2023-11-29 a la(s) 6 56 22 p m" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/819d8be6-7dcf-4589-a054-54931e4292ab">
 
 
 
