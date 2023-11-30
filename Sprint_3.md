@@ -675,9 +675,9 @@ _**COMPLETAR NUEVAS EVIDENCIAS DE COROUTINES**_
 
 ## Reporte de Accesibilidad
 
-Para el reporte de accesibilidad se instaló la aplicación **Accessibility Scanner** y se inicio la grabación pasando por las diferentes vistas de álbumes, artistas, coleccionistas y crear álbum con el objetivo de identificar mejores en los colores, textos, imágenes, etc y poder mejorar la aplicación para que sea más accesible. A continuación se describen los hallazgos en cada una de las vistas y las modificaciones que se realizaron. 
+Para el reporte de accesibilidad se instaló la aplicación **Accessibility Scanner** y se inicio la grabación pasando por las diferentes vistas de álbumes, artistas, coleccionistas y crear álbum con el objetivo de identificar mejores en los colores, textos, imágenes, etc y poder mejorar la aplicación para que sea más accesible. A continuación no se describen la totalidad de los hallazgos porque son más de cien, sin embargo se describen tres escenarios que cubren la mayoría de las vistas de la aplicación, las cuales son vista de catálogo de álbumes, detalle de un artista y crear un álbum. 
 
-* **Hallazgos de accesibilidad en la vista de álbumes**
+* **Hallazgos de accesibilidad en la vista de catálogo álbumes**
 
 En la siguiente imagen de álbumes se identificaron 15 sugerencias que se describen a continuación:
 
@@ -697,9 +697,21 @@ Sugerencias identificadas por la herramienta **Accessibility Scanner**
 <img width="413" alt="Captura de pantalla 2023-11-30 a la(s) 9 21 39 a m" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/5f45eff0-0dae-4f04-8537-15ea46204c2e">
 <img width="404" alt="Captura de pantalla 2023-11-30 a la(s) 9 21 48 a m" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/8c5db214-874c-44eb-b2a2-653844b088c2">
 
-* **Hallazgos de accesibilidad en la vista de artistas**
+* **Hallazgos de accesibilidad en la vista de detalle de artista**
 
-* **Hallazgos de accesibilidad en la vista de coleccionistas**
+En la siguiente imagen de detalle de artistas se identificaron cuatro sugerencias que se describen a continuación:
+
+<img width="324" alt="Captura de pantalla 2023-11-30 a la(s) 9 28 06 a m" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/d18df2c5-114a-4a5b-a119-4595c8a8f794">
+
+Sugerencias identificadas por la herramienta **Accessibility Scanner**
+
+<img width="405" alt="Captura de pantalla 2023-11-30 a la(s) 9 32 50 a m" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/53a7011e-eb34-4803-a301-ac7168376390">
+
+<img width="409" alt="Captura de pantalla 2023-11-30 a la(s) 9 32 58 a m" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/e0796758-b03a-4005-a7e0-fac02b8ed2b8">
+
+<img width="407" alt="Captura de pantalla 2023-11-30 a la(s) 9 33 05 a m" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/518434e5-b86c-48ca-886c-7b587cd814f8">
+
+* **Hallazgos de accesibilidad en la vista crear álbum**
 
 ## Evidencia reunión Lunes 20 de Noviembre del 2023
 
