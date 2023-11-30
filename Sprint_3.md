@@ -617,6 +617,15 @@ Otro aspecto importante para resaltar comparándolo con el perfilamiento que se 
 
 ![Captura de pantalla 2023-11-29 a la(s) 7 10 37 p m](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/3e50370a-9748-40cc-a389-52bbe4a2bb1b)
 
+El consumo de memoria descrita en el primer minuto describe dos aumentos importantes de memoria que no se habían visualizado con los escenarios realizados en la iteración 2. En este escenario en los primeros 10 segundos alcanzo los **64MB de memoria**, y en los siguientes 15 segundos incremento nuevamente a casi **90MB**, comparándolo con el escenario de listado de artistas se ve un incremento significativo debido a que en ese escenario nunca se supero los **64MB**, demostrando que esta historia de usuario que tiene más detalle especialmente en las imágenes de los álbumes genera que la aplicación de vinilos tenga que hacer un mayor uso de este recurso. La línea horizontal que se ve en la imagen fue el momento que el perfilamiento empezó a grabar el Heap Dump desde el minuto uno.
+
+![Captura de pantalla 2023-11-29 a la(s) 8 03 18 p m](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/784a4cf9-21ef-4be0-a439-15fdf24e9de4)
+
+Organizamos de mayor a menor los objetos que ocupan la mayor cantidad de memoria y se describen en la siguiente imagen.
+
+
+![Captura de pantalla 2023-11-29 a la(s) 8 14 18 p m](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/95f5f5a6-ff5f-425b-b1e3-2e5a4f0bd7ec)
+
 
 ## Micro-optimizaciones
 
