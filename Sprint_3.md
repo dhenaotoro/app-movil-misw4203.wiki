@@ -675,7 +675,7 @@ _**COMPLETAR NUEVAS EVIDENCIAS DE COROUTINES**_
 
 ## Reporte de Accesibilidad
 
-Para el reporte de accesibilidad se instaló la aplicación **Accessibility Scanner** y se inicio la grabación pasando por las diferentes vistas de álbumes, artistas, coleccionistas y crear álbum con el objetivo de identificar mejores en los colores, textos, imágenes, etc y poder mejorar la aplicación para que sea más accesible. A continuación no se describen la totalidad de los hallazgos porque son más de cien, sin embargo se describen tres escenarios que cubren la mayoría de las vistas de la aplicación, las cuales son vista de catálogo de álbumes, detalle de un artista y crear un álbum. 
+Para el reporte de accesibilidad se instaló la aplicación **Accessibility Scanner** y se inicio la grabación pasando por las diferentes vistas de álbumes, artistas, coleccionistas y crear álbum con el objetivo de identificar mejoras en los colores, textos, imágenes, etc y poder hacer la aplicación de vinilos más accesible. A continuación no se describen la totalidad de los hallazgos porque son más de cincuenta, sin embargo se describen tres escenarios que cubren la mayoría de las vistas de la aplicación, las cuales son vista de catálogo de álbumes, detalle de un artista y crear un álbum. 
 
 * **Hallazgos de accesibilidad en la vista de catálogo álbumes**
 
@@ -712,6 +712,17 @@ Sugerencias identificadas por la herramienta **Accessibility Scanner**
 <img width="407" alt="Captura de pantalla 2023-11-30 a la(s) 9 33 05 a m" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/518434e5-b86c-48ca-886c-7b587cd814f8">
 
 * **Hallazgos de accesibilidad en la vista crear álbum**
+
+En la siguiente imagen de crear álbum se identificaron nueve sugerencias que se describen a continuación:
+
+<img width="319" alt="Captura de pantalla 2023-11-30 a la(s) 9 45 56 a m" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/7a8f36a1-84da-453d-8012-020dc64688e9">
+
+Sugerencias identificadas por la herramienta **Accessibility Scanner**
+
+<img width="410" alt="Captura de pantalla 2023-11-30 a la(s) 9 48 01 a m" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/cf4b8bb0-c77a-43ad-92ea-2bd86388712b">
+<img width="409" alt="Captura de pantalla 2023-11-30 a la(s) 9 48 13 a m" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/41d55084-0c89-44a4-a061-0cb6a73ec946">
+<img width="406" alt="Captura de pantalla 2023-11-30 a la(s) 9 48 26 a m" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/c8a04ec8-ba0a-46a3-8961-07984dbadb7d">
+<img width="408" alt="Captura de pantalla 2023-11-30 a la(s) 9 48 38 a m" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/0f79b472-0e03-4b03-a39b-c694e2a91c3f">
 
 ## Evidencia reunión Lunes 20 de Noviembre del 2023
 
