@@ -675,7 +675,13 @@ _**COMPLETAR NUEVAS EVIDENCIAS DE COROUTINES**_
 
 ## Reporte de Accesibilidad
 
-_**COMPLETAR**_
+Para el reporte de accesibilidad se instaló la aplicación **Accessibility Scanner** y se inicio la grabación pasando por las diferentes vistas de álbumes, artistas, coleccionistas y crear álbum con el objetivo de identificar mejores en los colores, textos, imágenes, etc y poder mejorar la aplicación para que sea más accesible. A continuación se describen los hallazgos en cada una de las vistas y las modificaciones que se realizaron. 
+
+* Hallazgos de accesibilidad en la vista de álbumes
+
+* Hallazgos de accesibilidad en la vista de artistas
+
+* Hallazgos de accesibilidad en la vista de coleccionistas
 
 ## Evidencia reunión Lunes 20 de Noviembre del 2023
 
