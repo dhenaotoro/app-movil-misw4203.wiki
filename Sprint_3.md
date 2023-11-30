@@ -683,33 +683,19 @@ En la siguiente imagen de álbumes se identificaron 15 sugerencias que se descri
 
 <img width="323" alt="Captura de pantalla 2023-11-30 a la(s) 9 14 32 a m" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/251f467a-58a9-453e-8e4e-0c37ce8ccd19">
 
+Sugerencias identificadas por la herramienta **Accessibility Scanner**
+
 <img width="405" alt="Captura de pantalla 2023-11-30 a la(s) 9 19 43 a m" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/9c3d4845-d68f-476a-b776-d02cdc34383c">
-
-
 <img width="408" alt="Captura de pantalla 2023-11-30 a la(s) 9 19 57 a m" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/0e7bac99-18a5-4127-aec3-f9e41eaa5386">
-
-
 <img width="412" alt="Captura de pantalla 2023-11-30 a la(s) 9 20 09 a m" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/a9579b70-9cc3-4d1a-af69-893b6617238c">
-
-
 <img width="409" alt="Captura de pantalla 2023-11-30 a la(s) 9 20 22 a m" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/3d27c8f9-ac58-41a8-818a-3370869ae17c">
-
 <img width="406" alt="Captura de pantalla 2023-11-30 a la(s) 9 20 33 a m" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/0be8ea7b-ecb8-4223-b1a0-3d1df150c3de">
-
 <img width="411" alt="Captura de pantalla 2023-11-30 a la(s) 9 20 47 a m" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/7d4e11b7-4d7c-4fa3-b510-3b051181b0e9">
-
 <img width="407" alt="Captura de pantalla 2023-11-30 a la(s) 9 21 02 a m" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/5d662082-54b7-4d08-bbbf-1bf0dbbc0eef">
-
-
 <img width="411" alt="Captura de pantalla 2023-11-30 a la(s) 9 21 15 a m" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/70ef160a-0cec-40e2-9082-334763a6bbfa">
-
-
 <img width="405" alt="Captura de pantalla 2023-11-30 a la(s) 9 21 26 a m" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/2d1972d6-5bc9-4b12-9640-00cf44f0f7e5">
-
 <img width="413" alt="Captura de pantalla 2023-11-30 a la(s) 9 21 39 a m" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/5f45eff0-0dae-4f04-8537-15ea46204c2e">
-
 <img width="404" alt="Captura de pantalla 2023-11-30 a la(s) 9 21 48 a m" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/8c5db214-874c-44eb-b2a2-653844b088c2">
-
 
 * **Hallazgos de accesibilidad en la vista de artistas**
 
