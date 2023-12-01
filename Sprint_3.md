@@ -730,6 +730,7 @@ Sugerencias identificadas por la herramienta **Accessibility Scanner**
 | Antes | Después | Archivo | Línea de código | Resultado |
 | ------ | ------ | -------------------- | -------------------- | -------------------- |
 | <color name="app">#BBA5FF</color> | <color name="app">#9f80ff</color> | colors.xml | 10 | Se mejora el ratio de contraste de 2.11 a 2.99   |
+| <stroke android:width="1dp" android:color="#BBA5FF" /> | <stroke android:width="1dp" android:color="#9f80ff" /> | layout_bg.xml | 4 | Se mejora el ratio de contraste de 2.11 a 2.99   |
 
 Muchas de las sugerencias encontradas por Accesibility Scanner respecto a **Text Scalling** no se tuvieron en cuenta debido a que estamos siguiendo las buenas prácticas de utilizar "wrap_content" o "match_parent" y colocar el texto en medida de scalable pixels (sp) como de ve en la siguiente imagen
  
