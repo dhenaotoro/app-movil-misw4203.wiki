@@ -732,6 +732,7 @@ Sugerencias identificadas por la herramienta **Accessibility Scanner**
 | #BBA5FF | #9f80ff | colors.xml | 10 | Se mejora el ratio de contraste de 2.11 a 2.99   |
 | #BBA5FF"| #9f80ff | layout_bg.xml | 4 | Se mejora el ratio de contraste de 2.11 a 2.99   |
 | viewportHeight y viewportWidth = 24| viewportHeight y viewportWidth = 48 | baseline_more_horiz_24.xml | 2 | El ítem de los tres puntos se coloca más grande en sus dimensiones  |
+| layout_height = 43dp| layout_height = 48dp| new_album_form.xml | 82, 106, 130 | La altura de los campos de texto se aumenta |
 
 ![Accesibilidad - Moviles - Vinilos](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/5741e73f-2fbb-4f05-a8bd-e2b803ade8ae)
 
