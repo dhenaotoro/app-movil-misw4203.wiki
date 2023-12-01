@@ -731,6 +731,10 @@ Sugerencias identificadas por la herramienta **Accessibility Scanner**
 | ------ | ------ | -------------------- | -------------------- | -------------------- |
 | <color name="app">#BBA5FF</color> | <color name="app">#9f80ff</color> | colors.xml | 10 | Se mejora el ratio de contraste de 2.11 a 2.99   |
 
+Muchas de las sugerencias encontradas por Accesibility Scanner respecto a **Text Scalling** no se tuvieron en cuenta debido a que estamos siguiendo las buenas prácticas de utilizar "wrap_content" o "match_parent" y colocar el texto en medida de scalable pixels (sp) como de ve en la siguiente imagen
+ 
+![Captura de pantalla 2023-12-01 a la(s) 8 59 19 a m](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/7741d788-de1b-4d76-adbf-f51a5a74b54f)
+
 ## Evidencia reunión Lunes 20 de Noviembre del 2023
 
 ### Participantes: 
