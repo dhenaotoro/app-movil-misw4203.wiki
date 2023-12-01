@@ -725,6 +725,12 @@ Sugerencias identificadas por la herramienta **Accessibility Scanner**
 <img width="406" alt="Captura de pantalla 2023-11-30 a la(s) 9 48 26 a m" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/c8a04ec8-ba0a-46a3-8961-07984dbadb7d">
 <img width="408" alt="Captura de pantalla 2023-11-30 a la(s) 9 48 38 a m" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/0f79b472-0e03-4b03-a39b-c694e2a91c3f">
 
+* **Cambios realizados para mejorar la accesibilidad**
+
+| Antes | Después | Archivo | Línea de código | Resultado |
+| ------ | ------ | -------------------- | -------------------- |
+| <color name="app">#BBA5FF</color> | <color name="app">#9f80ff</color> | colors.xml | 10 | Se mejora el ratio de contraste de 2.11 a 2.99   |
+
 ## Evidencia reunión Lunes 20 de Noviembre del 2023
 
 ### Participantes: 
