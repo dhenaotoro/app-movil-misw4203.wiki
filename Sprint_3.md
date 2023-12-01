@@ -728,7 +728,7 @@ Sugerencias identificadas por la herramienta **Accessibility Scanner**
 * **Cambios realizados para mejorar la accesibilidad**
 
 | Antes | Después | Archivo | Línea de código | Resultado |
-| ------ | ------ | -------------------- | -------------------- |
+| ------ | ------ | -------------------- | -------------------- | -------------------- |
 | <color name="app">#BBA5FF</color> | <color name="app">#9f80ff</color> | colors.xml | 10 | Se mejora el ratio de contraste de 2.11 a 2.99   |
 
 ## Evidencia reunión Lunes 20 de Noviembre del 2023
