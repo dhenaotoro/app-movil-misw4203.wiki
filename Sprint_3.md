@@ -521,7 +521,7 @@ _**COMPLETAR**_
 <img width="1556" alt="Captura de pantalla 2023-11-29 a la(s) 10 41 49 a m" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/6644e917-782b-412d-a9ee-cb6fdc5bdb3a">
 
 
-A continuación se describen los resultados obtenidos ejecutando en **Firebase** pruebas tipo Robo sobre el APK de la aplicación de vinilos.
+A continuación se describen los resultados obtenidos ejecutando en **Firebase** pruebas tipo Robo sobre el APK de la aplicación de vinilos. La aplicación genera un error en la historia de usuario de crear álbum ya que en las pruebas Robo no ingresa la fecha con el formato permitido impidiendo que pueda avanzar con el resto de las pruebas.
 
 Los parámetros de entrada que utilizamos para ejecutar las pruebas en Firebase fueron las siguientes:
 
@@ -531,15 +531,17 @@ Los parámetros de entrada que utilizamos para ejecutar las pruebas en Firebase 
 
 * **Gráfico de rastreo**
 
-_**COMPLETAR**_
+![Captura de pantalla 2023-12-02 a la(s) 11 01 35 a m](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/0d7ad0bb-0611-45a6-aad1-1e5e7d98a42a)
+
 
 * **Video de Pruebas**
 
-_**COMPLETAR**_
+El video obtenido con firebase se encuentra [**__aquí__**](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/fc4cb54d-eb31-43c7-b79a-e5c05c96a620)
 
 * **Rendimiento**
 
-_**COMPLETAR**_
+![Captura de pantalla 2023-12-02 a la(s) 11 07 04 a m](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/42c2c267-1f38-47a4-85ad-527e80875daf)
+
 
 
 ## Reporte Perfilamiento Aplicación Vinilos
