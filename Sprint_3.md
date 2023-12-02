@@ -695,8 +695,29 @@ _**Antes:**_
 _**Después:**_
 ![image](https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/8fc04435-8b6c-4cc7-ae48-ed0b1a50f96b)
 
+## Mejoramiento de consumo de CPU
+El uso de el componente Room de Jetpack junto con SQLite, es una manera de implementar una memory caché temporal para todas las consultas de artistas, coleccionistas y albumes, esto en caso de que llegue a fallar la conexión a internet por alguna externa a la aplicación (Falta de datos, etc).
 
+1. Caché al consultar la lista de colectores:
+![image](https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/f23ede61-8917-4c36-9866-69208912a36c)
 
+2. Caché al consultar la lista de artistas:
+![image](https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/af29458e-c287-429b-bcd5-c4b6ae102524)
+
+3. Caché al consultar la lista de albumes:
+![image](https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/d5702baa-a41c-41bb-a3c2-1f3bf4fd22b2)
+
+Por otro lado se implementa un patrón de diseño conocido como singleton para crear en tiempo de ejecución un solo objeto (y nada más que uno) encargado de manejar la conexión con la base de datos SQLite.
+![image](https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/dd76e9a6-7439-4143-a29e-21ae8b993305)
+
+A nivel de cada view model se hace uso de ese objeto singleton:
+
+1. **Archivo CollectorViewModel** (Ver la línea 19 del archivo):
+![image](https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/88e9e9d8-fd92-42a4-abd1-a9d5e189f062)
+2. **Archivo AlbumViewModel** (Ver la línea 19 del archivo):
+![image](https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/d7baedfb-d550-4ae9-b93a-727982abfd90)
+3. **Archivo ArtistViewModel** (Ver la línea 19 del archivo):
+![image](https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/0868a412-59e1-49bc-b132-5bc7fb0003de)
 
 # [APK Semana 7](https://github.com/dhenaotoro/app-movil-misw4203/releases/tag/v1.0.3)
 
