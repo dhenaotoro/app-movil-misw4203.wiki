@@ -723,7 +723,7 @@ A nivel de cada view model se hace uso de ese objeto singleton:
 
 ## Reporte de Accesibilidad
 
-Para el reporte de accesibilidad se instaló la aplicación **Accessibility Scanner** y se inicio la grabación pasando por las diferentes vistas de álbumes, artistas, coleccionistas y crear álbum con el objetivo de identificar mejoras en los colores, textos, imágenes, etc y poder hacer la aplicación de vinilos más accesible. A continuación no se describen la totalidad de los hallazgos porque son más de cincuenta, sin embargo se describen tres escenarios que cubren la mayoría de las vistas de la aplicación, las cuales son vista de catálogo de álbumes, detalle de un artista y crear un álbum. 
+Para el reporte de accesibilidad se utilizaron dos herramientas la aplicación **Accessibility Scanner** y **Google Firebase**. Con la aplicación **Accesibility Scanner** se inicio la grabación pasando por las diferentes vistas de álbumes, artistas, coleccionistas y crear álbum con el objetivo de identificar mejoras en los colores, textos, imágenes, etc y poder hacer la aplicación de vinilos más accesible. A continuación no se describen la totalidad de los hallazgos porque son más de cincuenta, sin embargo se describen tres escenarios que cubren la mayoría de las vistas de la aplicación, las cuales son vista de catálogo de álbumes, detalle de un artista y crear un álbum. 
 
 * **Hallazgos de accesibilidad en la vista de catálogo álbumes**
 
@@ -771,6 +771,16 @@ Sugerencias identificadas por la herramienta **Accessibility Scanner**
 <img width="409" alt="Captura de pantalla 2023-11-30 a la(s) 9 48 13 a m" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/41d55084-0c89-44a4-a061-0cb6a73ec946">
 <img width="406" alt="Captura de pantalla 2023-11-30 a la(s) 9 48 26 a m" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/c8a04ec8-ba0a-46a3-8961-07984dbadb7d">
 <img width="408" alt="Captura de pantalla 2023-11-30 a la(s) 9 48 38 a m" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/0f79b472-0e03-4b03-a39b-c694e2a91c3f">
+
+* **Hallazgos de accesibilidad con la herramienta Google Firebase**
+
+![Captura de pantalla 2023-12-02 a la(s) 11 03 43 a m](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/5962b253-480d-4841-b5cb-0d0399a72ed9)
+![Captura de pantalla 2023-12-02 a la(s) 11 03 50 a m](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/1bd33637-45ce-4891-a9e6-723f8087c454)
+
+![Captura de pantalla 2023-12-02 a la(s) 11 04 01 a m](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/26d3509f-c4aa-4b54-9a76-0b9a301f6feb)
+![Captura de pantalla 2023-12-02 a la(s) 11 04 09 a m](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/5269d23f-2688-4db8-9dd4-f7a5cd4da991)
+![Captura de pantalla 2023-12-02 a la(s) 11 04 26 a m](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/6d68aa60-9aae-4d2c-b61c-1e98a3d3fef7)
+
 
 * **Cambios realizados para mejorar la accesibilidad**
 
