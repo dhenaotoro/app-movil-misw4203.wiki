@@ -636,11 +636,6 @@ Para concluir el escenario 1 listado y detalle de álbumes y comparándolo con l
 
 _**COMPLETAR**_
 
-### Mejoramiento de memoria dentro de las micro-optimizaciones:
-
-Dentro de las micro-optimizaciones se realizó un ajuste a aquellas que estaban relacionadas con la sección `Android Lint: Performance`. A excepción de una mejora que no se pudo ejecutar debido a una dependencia que no se pudo obtener en gradle, la dependencia conocidad como `ksp` de Kotlin. Estas mejoras permiten un mejoramiento al consumo de memoria.
-![image](https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/3ba3fcd8-0e2e-45dd-950b-d430ea9ca37e)
-
 ## Implementación de la librería de Coroutines de Kotlin
 Se usó esta librería para independizar la creación de un album del hilo principal. De esta forma, el hilo principal se encargará de la renderización de la parte visual de la aplicación y la gestión de la aplicación en Android. En su defecto, las creaciones también deben jugar un papel asíncrono.
 
@@ -655,8 +650,53 @@ Se usó esta librería para independizar la creación de un album del hilo princ
 - Código del archivo `AlbumViewModel.kt` (Ver las líneas 60 a 66 o el contenido de la función `createAlbum()`, donde se implementa un contexto con Hilos que usan Dispatchers de tipo IO para crear un album)
 ![image](https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/da77313f-cdf4-4342-a40e-736ce768022a)
 
+## Mejoramiento de memoria
 
-_**COMPLETAR NUEVAS EVIDENCIAS DE COROUTINES**_
+### Mejoras relacionadas con micro-optimizaciones:
+
+Dentro de las micro-optimizaciones se realizó un ajuste a aquellas que estaban relacionadas con la sección `Android Lint: Performance`. A excepción de una mejora que no se pudo ejecutar debido a una dependencia que no se pudo obtener en gradle, la dependencia conocidad como `ksp` de Kotlin. Estas mejoras permiten un mejoramiento al consumo de memoria al eliminar recursos innecesarios de la sección `res` de los recursos de la aplicación de Android.
+![image](https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/3ba3fcd8-0e2e-45dd-950b-d430ea9ca37e)
+
+### Mejoras manuales que evitan crear variables dentro de recorridos for, y evitan la generación de múltiples eventos del garbage collector.
+
+1. Al obtener tracks de un album:
+_**Antes:**_
+![image](https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/0cc268f2-a972-4434-91fa-7f8080a1142b)
+_**Después:**_
+![image](https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/47a05bfe-b665-46fa-8a82-6b7acaaea0eb)
+
+2. Al obtener performers de un album:
+_**Antes:**_
+![image](https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/bdcaf572-b697-4e0c-9e7b-1ed6491cf662)
+_**Después:**_
+![image](https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/84637fe9-04d8-4222-8a08-aa0ae82f9184)
+
+3. Al obtener los performers favoritos de un coleccionista:
+_**Antes:**_
+![image](https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/37df4854-e591-4af5-83ca-66f86a33e9f3)
+_**Después:**_
+![image](https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/13f2ceb4-ba82-4d33-b979-8254b5be96a5)
+
+4. Al obtener coleccionistas:
+_**Antes:**_
+![image](https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/32277038-0ff1-4133-a33a-627a2ea85f46)
+_**Después:**_
+![image](https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/38df3542-829f-4a8a-ad2c-69740bcac9ea)
+
+5. Al obtener artistas:
+_**Antes:**_
+![image](https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/b1eb4a86-91b3-4929-a583-ebe88f4995e2)
+_**Después:**_
+![image](https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/0ac146ca-2824-486a-990d-e3921d75c4c4)
+
+6. Al obtener albumes:
+_**Antes:**_
+![image](https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/58f8058b-52d3-4243-a9f0-6f9581e81202)
+_**Después:**_
+![image](https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/8fc04435-8b6c-4cc7-ae48-ed0b1a50f96b)
+
+
+
 
 # [APK Semana 7](https://github.com/dhenaotoro/app-movil-misw4203/releases/tag/v1.0.3)
 
