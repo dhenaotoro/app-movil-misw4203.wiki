@@ -660,37 +660,37 @@ Dentro de las micro-optimizaciones se realizó un ajuste a aquellas que estaban 
 ### Mejoras manuales que evitan crear variables dentro de recorridos for, y evitan la generación de múltiples eventos del garbage collector.
 
 1. Al obtener tracks de un album:
-_**Antes:**_
+<br>_**Antes:**_
 ![image](https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/0cc268f2-a972-4434-91fa-7f8080a1142b)
 _**Después:**_
 ![image](https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/47a05bfe-b665-46fa-8a82-6b7acaaea0eb)
 
 2. Al obtener performers de un album:
-_**Antes:**_
+<br>_**Antes:**_
 ![image](https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/bdcaf572-b697-4e0c-9e7b-1ed6491cf662)
 _**Después:**_
 ![image](https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/84637fe9-04d8-4222-8a08-aa0ae82f9184)
 
 3. Al obtener los performers favoritos de un coleccionista:
-_**Antes:**_
+<br>_**Antes:**_
 ![image](https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/37df4854-e591-4af5-83ca-66f86a33e9f3)
 _**Después:**_
 ![image](https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/13f2ceb4-ba82-4d33-b979-8254b5be96a5)
 
 4. Al obtener coleccionistas:
-_**Antes:**_
+<br>_**Antes:**_
 ![image](https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/32277038-0ff1-4133-a33a-627a2ea85f46)
 _**Después:**_
 ![image](https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/38df3542-829f-4a8a-ad2c-69740bcac9ea)
 
 5. Al obtener artistas:
-_**Antes:**_
+<br>_**Antes:**_
 ![image](https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/b1eb4a86-91b3-4929-a583-ebe88f4995e2)
 _**Después:**_
 ![image](https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/0ac146ca-2824-486a-990d-e3921d75c4c4)
 
 6. Al obtener albumes:
-_**Antes:**_
+<br>_**Antes:**_
 ![image](https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/58f8058b-52d3-4243-a9f0-6f9581e81202)
 _**Después:**_
 ![image](https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/8fc04435-8b6c-4cc7-ae48-ed0b1a50f96b)
@@ -800,20 +800,6 @@ Muchas de las sugerencias encontradas por Accesibility Scanner respecto a **Text
 - Sebastian Pineda. 
 - Daniel Henao. 
 ![image](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/90f6858e-8b7e-4f9e-98c9-49a46333b79c)
-
-## Implementación de la librería de Coroutines de Kotlin
-Se usó esta librería para evitar situaciones relacionadar con ANR's. En este caso la creación de un album también fue vinculada a esta solución, donde la creación del album esta aislada del hilo principal. De esta forma, el hilo principal se encargará de la renderización de la parte visual de la aplicación y la gestión de la aplicación en Android. En su defecto, la creación es una operación que también se realizará de manera asincrona y su resultado será indempotente.
-
-### Evidencia para creacion de un album:
-
-- Código del archivo `CollectorServiceAdapter.kt` (Ver el contenido de la función `getCollectors()` el cual corresponde a una función de tipo suspendido y usa una coroutine a partir de la utilidad suspendCoroutine)
-<img width="1440" alt="CollectorServiceAdapter" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/f315e50b-5917-44f6-a3eb-e48205abcf35">
-
-- Código del archivo `CollectorRepository.kt` (Ver el contenido de la función `refreshCollectors()` el cual corresponde a una función de tipo suspendido)
-<img width="1440" alt="CollectorRepository" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/cdc8bfa3-2d56-4866-b8a3-f5eac0e7ae17">
-
-- Código del archivo `CollectorViewModel.kt` (Ver las líneas 39 a 51 o el contenido de la función `refreshCollectorsFromNetwork()`, donde se implementa un contexto con Hilos que usan Dispatchers de tipo IO para cargar la lista de coleccionistas)
-<img width="1440" alt="CollectorViewModel" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/71db71c6-8caf-4996-9dd6-a0901d343b0b">
 
 ### Resumen de bitácora:
 
