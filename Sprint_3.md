@@ -12,9 +12,6 @@ El link de la retrospectiva se puede encontrar [**__aquí__**](https://miro.com/
 
 ## Cálculo y gráficas de velocidad iteración 2
 
-![Captura de pantalla 2023-12-02 a la(s) 10 28 49 a m](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/8130e9b5-2d32-4ef9-89b8-0244ee5491cb)
-
-
 **Historia base (Catálogo de Albumes)**
 
 ![Captura de pantalla 2023-11-17 a la(s) 6 35 01 p m](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/7663d875-8ce9-4f0f-82f9-c8bb48f4ef72)
@@ -30,7 +27,7 @@ El link de la retrospectiva se puede encontrar [**__aquí__**](https://miro.com/
 
 **Gráfica de velocidad iteración 2**
 
-![Captura de pantalla 2023-11-24 a la(s) 2 47 14 p m](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/8fd6cbea-ee03-4d9f-a187-fa32c6b22bac)
+![Captura de pantalla 2023-12-02 a la(s) 10 28 49 a m](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/8130e9b5-2d32-4ef9-89b8-0244ee5491cb)
 
 
 **Reflexión de la estimación de la iteración 2**
@@ -791,6 +788,21 @@ Sugerencias identificadas por la herramienta **Accessibility Scanner**
 Muchas de las sugerencias encontradas por Accesibility Scanner respecto a **Text Scalling** no se tuvieron en cuenta debido a que estamos siguiendo las buenas prácticas de utilizar "wrap_content" o "match_parent" y colocar el texto en medida de scalable pixels (sp) como de ve en la siguiente imagen
  
 ![Captura de pantalla 2023-12-01 a la(s) 8 59 19 a m](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/7741d788-de1b-4d76-adbf-f51a5a74b54f)
+
+## Evidencia reunión Lunes 27 de Noviembre del 2023
+
+### Participantes: 
+
+- Diego Martin. 
+- Iván Sánchez. 
+- Sebastian Pineda. 
+- Daniel Henao. 
+
+![image (1)](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/612e4bff-36f0-46a7-841f-a7896f4d2ce7)
+### Resumen de bitácora:
+
+* Nos distribuimos responsabilidades de cara a terminar el sprint 3.
+* Tiempo límite para volvernos a reunir y mirar el avance, sábado 2 de Diciembre 13:00.
 
 ## Evidencia reunión Lunes 20 de Noviembre del 2023
 
