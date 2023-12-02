@@ -636,6 +636,11 @@ Para concluir el escenario 1 listado y detalle de álbumes y comparándolo con l
 
 _**COMPLETAR**_
 
+### Mejoramiento de memoria dentro de las micro-optimizaciones:
+
+Dentro de las micro-optimizaciones se realizó un ajuste a aquellas que estaban relacionadas con la sección `Android Lint: Performance`. A excepción de una mejora que no se pudo ejecutar debido a una dependencia que no se pudo obtener en gradle, la dependencia conocidad como `ksp` de Kotlin. Estas mejoras permiten un mejoramiento al consumo de memoria.
+![image](https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/3ba3fcd8-0e2e-45dd-950b-d430ea9ca37e)
+
 ## Implementación de la librería de Coroutines de Kotlin
 Se usó esta librería para independizar la creación de un album del hilo principal. De esta forma, el hilo principal se encargará de la renderización de la parte visual de la aplicación y la gestión de la aplicación en Android. En su defecto, las creaciones también deben jugar un papel asíncrono.
 
