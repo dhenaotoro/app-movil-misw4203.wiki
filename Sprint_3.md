@@ -12,7 +12,8 @@ El link de la retrospectiva se puede encontrar [**__aquí__**](https://miro.com/
 
 ## Cálculo y gráficas de velocidad iteración 2
 
-A continuación, se describe el cálculo y gráfica de velocidad respecto a las historias desarrolladas en el sprint 2
+![Captura de pantalla 2023-12-02 a la(s) 10 28 49 a m](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/8130e9b5-2d32-4ef9-89b8-0244ee5491cb)
+
 
 **Historia base (Catálogo de Albumes)**
 
