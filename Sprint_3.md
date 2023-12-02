@@ -637,38 +637,19 @@ Para concluir el escenario 1 listado y detalle de álbumes y comparándolo con l
 _**COMPLETAR**_
 
 ## Implementación de la librería de Coroutines de Kotlin
-Se usó esta librería para independizar la consulta de información en forma de lista del hilo principal tanto de los coleccionistas, álbumes y artistas. De esta forma, el hilo principal se encargará de la renderización de la parte visual de la aplicación y la gestión de la aplicación en Android. En su defecto, consultas donde pueden tener resultados de miles o millones como lo son las operaciones GET de álbumes, artistas y coleccionistas requieren del uso de Hilos independientes que gestionen esa responsabilidad de manera independiente y asíncrona.
+Se usó esta librería para independizar la creación de un album del hilo principal. De esta forma, el hilo principal se encargará de la renderización de la parte visual de la aplicación y la gestión de la aplicación en Android. En su defecto, las creaciones también deben jugar un papel asíncrono.
 
-### Evidencia para coleccionistas:
+### Evidencia para crear un album:
 
-- Código del archivo `CollectorServiceAdapter.kt` (Ver el contenido de la función `getCollectors()` el cual corresponde a una función de tipo suspendido y usa una coroutine a partir de la utilidad suspendCoroutine)
-<img width="1440" alt="CollectorServiceAdapter" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/f315e50b-5917-44f6-a3eb-e48205abcf35">
+- Código del archivo `AlbumServiceAdapter.kt` (Ver el contenido de la función `postAlbum()` el cual corresponde a una función de tipo suspendido y usa una coroutine a partir de la utilidad suspendCoroutine)
+![image](https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/24afb8c8-d83c-4104-b1eb-2742a91afcd6)
 
-- Código del archivo `CollectorRepository.kt` (Ver el contenido de la función `refreshCollectors()` el cual corresponde a una función de tipo suspendido)
-<img width="1440" alt="CollectorRepository" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/cdc8bfa3-2d56-4866-b8a3-f5eac0e7ae17">
+- Código del archivo `AlbumRepository.kt` (Ver el contenido de la función `createAlbum()` el cual corresponde a una función de tipo suspendido)
+![image](https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/6ff11696-e149-4bf1-bf26-c2533cb74d90)
 
-- Código del archivo `CollectorViewModel.kt` (Ver las líneas 39 a 51 o el contenido de la función `refreshCollectorsFromNetwork()`, donde se implementa un contexto con Hilos que usan Dispatchers de tipo IO para cargar la lista de coleccionistas)
-<img width="1440" alt="CollectorViewModel" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/71db71c6-8caf-4996-9dd6-a0901d343b0b">
+- Código del archivo `AlbumViewModel.kt` (Ver las líneas 60 a 66 o el contenido de la función `createAlbum()`, donde se implementa un contexto con Hilos que usan Dispatchers de tipo IO para crear un album)
+![image](https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/da77313f-cdf4-4342-a40e-736ce768022a)
 
-### Evidencia para artistas:
-- Código del archivo `ArtistServiceAdapter.kt` (Ver el contenido de la función `getArtists()` el cual corresponde a una función de tipo suspendido y usa una coroutine a partir de la utilidad suspendCoroutine)
-<img width="1440" alt="ArtistServiceAdapter" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/75f0a09e-0401-4fe9-bf68-f178276d2861">
-
-- Código del archivo `ArtistRepository.kt` (Ver el contenido de la función `refreshArtists()` el cual corresponde a una función de tipo suspendido)
-<img width="1440" alt="ArtistRepository" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/801ca3e9-ff69-468d-8b40-3fe14928fd3a">
-
-- Código del archivo `ArtistViewModel.kt` (Ver el contenido de la función `refreshArtistsFromNetwork()`, donde se implementa un contexto con Hilos que usan Dispatchers de tipo IO para cargar la lista de artistas)
-<img width="1440" alt="ArtistViewModel" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/ba40321a-a790-45e3-9623-0b86d6b33013">
-
-### Evidencia para albumes:
-- Código del archivo `AlbumServiceAdapter.kt` (Ver el contenido de la función `getAlbums()` el cual corresponde a una función de tipo suspendido y usa una coroutine a partir de la utilidad suspendCoroutine)
-<img width="1440" alt="AlbumServiceAdapter" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/3d110ed4-8ee7-45ca-8963-5a1ce3d6fb82">
-
-- Código del archivo `AlbumRepository.kt` (Ver el contenido de la función `refreshAlbums()` el cual corresponde a una función de tipo suspendido)
-<img width="1440" alt="AlbumRepository" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/3995649f-4095-43f7-a261-00e2e549a367">
-
-- Código del archivo `AlbumViewModel.kt` (Ver contenido de la función `refreshAlbumsFromNetwork()`, donde se implementa un contexto con Hilos que usan Dispatchers de tipo IO para cargar la lista de álbumes)
-<img width="1440" alt="AlbumViewModel" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/1c9717a1-511f-402b-9593-c92015b38194">
 
 _**COMPLETAR NUEVAS EVIDENCIAS DE COROUTINES**_
 
@@ -743,40 +724,6 @@ Sugerencias identificadas por la herramienta **Accessibility Scanner**
 Muchas de las sugerencias encontradas por Accesibility Scanner respecto a **Text Scalling** no se tuvieron en cuenta debido a que estamos siguiendo las buenas prácticas de utilizar "wrap_content" o "match_parent" y colocar el texto en medida de scalable pixels (sp) como de ve en la siguiente imagen
  
 ![Captura de pantalla 2023-12-01 a la(s) 8 59 19 a m](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/7741d788-de1b-4d76-adbf-f51a5a74b54f)
-
-## Implementación de la librería de Coroutines de Kotlin
-Se usó esta librería para independizar la consulta de información en forma de lista del hilo principal tanto de los coleccionistas, álbumes y artistas. De esta forma, el hilo principal se encargará de la renderización de la parte visual de la aplicación y la gestión de la aplicación en Android. En su defecto, consultas donde pueden tener resultados de miles o millones como lo son las operaciones GET de álbumes, artistas y coleccionistas requieren del uso de Hilos independientes que gestionen esa responsabilidad de manera independiente y asíncrona.
-
-### Evidencia para coleccionistas:
-
-- Código del archivo `CollectorServiceAdapter.kt` (Ver el contenido de la función `getCollectors()` el cual corresponde a una función de tipo suspendido y usa una coroutine a partir de la utilidad suspendCoroutine)
-<img width="1440" alt="CollectorServiceAdapter" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/f315e50b-5917-44f6-a3eb-e48205abcf35">
-
-- Código del archivo `CollectorRepository.kt` (Ver el contenido de la función `refreshCollectors()` el cual corresponde a una función de tipo suspendido)
-<img width="1440" alt="CollectorRepository" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/cdc8bfa3-2d56-4866-b8a3-f5eac0e7ae17">
-
-- Código del archivo `CollectorViewModel.kt` (Ver las líneas 39 a 51 o el contenido de la función `refreshCollectorsFromNetwork()`, donde se implementa un contexto con Hilos que usan Dispatchers de tipo IO para cargar la lista de coleccionistas)
-<img width="1440" alt="CollectorViewModel" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/71db71c6-8caf-4996-9dd6-a0901d343b0b">
-
-### Evidencia para artistas:
-- Código del archivo `ArtistServiceAdapter.kt` (Ver el contenido de la función `getArtists()` el cual corresponde a una función de tipo suspendido y usa una coroutine a partir de la utilidad suspendCoroutine)
-<img width="1440" alt="ArtistServiceAdapter" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/75f0a09e-0401-4fe9-bf68-f178276d2861">
-
-- Código del archivo `ArtistRepository.kt` (Ver el contenido de la función `refreshArtists()` el cual corresponde a una función de tipo suspendido)
-<img width="1440" alt="ArtistRepository" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/801ca3e9-ff69-468d-8b40-3fe14928fd3a">
-
-- Código del archivo `ArtistViewModel.kt` (Ver el contenido de la función `refreshArtistsFromNetwork()`, donde se implementa un contexto con Hilos que usan Dispatchers de tipo IO para cargar la lista de artistas)
-<img width="1440" alt="ArtistViewModel" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/ba40321a-a790-45e3-9623-0b86d6b33013">
-
-### Evidencia para albumes:
-- Código del archivo `AlbumServiceAdapter.kt` (Ver el contenido de la función `getAlbums()` el cual corresponde a una función de tipo suspendido y usa una coroutine a partir de la utilidad suspendCoroutine)
-<img width="1440" alt="AlbumServiceAdapter" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/3d110ed4-8ee7-45ca-8963-5a1ce3d6fb82">
-
-- Código del archivo `AlbumRepository.kt` (Ver el contenido de la función `refreshAlbums()` el cual corresponde a una función de tipo suspendido)
-<img width="1440" alt="AlbumRepository" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/3995649f-4095-43f7-a261-00e2e549a367">
-
-- Código del archivo `AlbumViewModel.kt` (Ver contenido de la función `refreshAlbumsFromNetwork()`, donde se implementa un contexto con Hilos que usan Dispatchers de tipo IO para cargar la lista de álbumes)
-<img width="1440" alt="AlbumViewModel" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/1c9717a1-511f-402b-9593-c92015b38194">
 
 ## Evidencia reunión Lunes 20 de Noviembre del 2023
 
