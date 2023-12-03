@@ -506,10 +506,6 @@ public class CrearAlbumTest {
 
 ![Captura de pantalla 2023-11-29 a la(s) 10 30 46 a m](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/06ee7d0d-02b4-4b65-850d-1327ebbebbf9)
 
-* **Resultados historia de usuario asociar tracks con un álbum**
-
-_**COMPLETAR**_
-
 * **Resultados historia de usuario crear un álbum**
 
 <img width="1556" alt="Captura de pantalla 2023-11-29 a la(s) 10 41 49 a m" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/6644e917-782b-412d-a9ee-cb6fdc5bdb3a">
