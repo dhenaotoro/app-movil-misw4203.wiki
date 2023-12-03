@@ -309,7 +309,7 @@ public class ArtistaDetailTest {
 
 ```
 
-* **Test historia de usuario detalle de álbum**
+* **Test historia de usuario detalle de álbum y asociar tracks a un álbum**
 
 ```
 public class AlbumDetailTest {
@@ -333,12 +333,6 @@ public class AlbumDetailTest {
     }
 }
 ```
-
-
-* **Test historia de usuario asociar tracks con un álbum**
-
-
-_**COMPLETAR**_
 
 * **Test historia de usuario crear un álbum**
 
@@ -507,7 +501,7 @@ public class CrearAlbumTest {
 
 <img width="836" alt="Captura de pantalla 2023-11-19 a la(s) 2 47 11 p m" src="https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/40b6e29d-aa2f-48b0-b0cd-a9960ec981c6">
 
-* **Resultados historia de usuario consultar información detallada de un álbum**
+* **Resultados historia de usuario consultar información detallada de un álbum con sus tracks asociados**
 
 
 ![Captura de pantalla 2023-11-29 a la(s) 10 30 46 a m](https://github.com/dhenaotoro/app-movil-misw4203/assets/124512110/06ee7d0d-02b4-4b65-850d-1327ebbebbf9)
