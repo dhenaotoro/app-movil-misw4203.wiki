@@ -622,10 +622,6 @@ En el consumo de red el aspecto más importante y que se observa claramente en l
 
 Para concluir el escenario 1 listado y detalle de álbumes y comparándolo con los resultados anteriores de listado y detalle de coleccionistas, se observa que el hecho que en este escenario el backend devuelva una URL y toque generar la imagen con la librería de Picasso genera un impacto significativo en el consumo de los recursos de CPU y memoria. Los hilos principales de _movil_misw4203 y RenderThread influyen en el consumo de CPU, sin embargo los thread de Picasso vistos en este escenario generan un gran impacto en este recurso. 
 
-## Micro-optimizaciones
-
-_**COMPLETAR**_
-
 ## Implementación de la librería de Coroutines de Kotlin
 Se usó esta librería para independizar la creación de un album del hilo principal. De esta forma, el hilo principal se encargará de la renderización de la parte visual de la aplicación y la gestión de la aplicación en Android. En su defecto, las creaciones también deben jugar un papel asíncrono.
 
