@@ -720,6 +720,7 @@ A nivel de cada view model se hace uso de ese objeto singleton:
 ![image](https://github.com/dhenaotoro/app-movil-misw4203/assets/78186561/0868a412-59e1-49bc-b132-5bc7fb0003de)
 
 # [APK Semana 7](https://github.com/dhenaotoro/app-movil-misw4203/releases/tag/v1.0.3)
+# [APK Semana 8](https://github.com/dhenaotoro/app-movil-misw4203/releases/tag/v1.0.4)
 
 ## Reporte de Accesibilidad
 
